@@ -1,0 +1,111 @@
+{
+  "id": "VIT-001-DSM",
+  "name": "Quali-C Vitamin C",
+  "brand": "Quali-C by DSM-Firmenich",
+  "type": "Branded Ingredient",
+  "categories": ["Vitamins", "Ascorbic Acid", "Dietary Supplements", "Functional Foods", "Pharma Grade"],
+  "description": {
+    "short": "Premium pharmaceutical-grade vitamin C (ascorbic acid) produced in Scotland, offering exceptional purity, stability, and sustainability with the lowest carbon footprint in the industry.",
+    "full": "Quali-C is the world's first branded vitamin C, manufactured exclusively by DSM-Firmenich at their state-of-the-art facility in Dalry, Scotland. As the only Western producer of ascorbic acid (vitamin C) outside of China, Quali-C represents the highest standards of quality, sustainability, and regulatory compliance. The product is produced through a fermentation-based synthesis from non-GMO corn sugar, ensuring traceability back to the field of origin. Quali-C is available in more than 15 different forms including straight or granulated formulations, tailored to specific end-use applications such as direct compression tablets, hard-shell capsules, and beverage fortification. The proprietary manufacturing process delivers one of the whitest ascorbic acid powders in the market, making it ideal for applications where color and appearance are critical, such as pharmaceutical tablets and direct compression formulations. With a 36-month shelf life and exceptional thermal stability, Quali-C maintains its potency and performance throughout the product lifecycle. The ingredient boasts the lowest carbon footprint in the industry, with 49% lower greenhouse gas emissions compared to average alternative suppliers, supporting sustainability commitments. Quali-C is certified organic, halal, kosher, and vegan, meeting diverse dietary and religious requirements. Comprehensive regulatory documentation is available including Chemical Expertise Protocol (CEP), United States Drug Master File (USDMF), and other Regulatory Master Files for pharmaceutical registration across major markets. The product is manufactured under strict Good Manufacturing Practices (GMP) in an ISO 9001 and ISO 14001 certified facility, ensuring consistent quality batch after batch. Quali-C is widely used in dietary supplements, fortified foods and beverages, pharmaceutical formulations, cosmetic products, and functional food applications where premium quality and regulatory-approved vitamin C is required."
+  },
+  "specifications": {
+    "purity": "99.5% minimum (USP/BP grade)",
+    "form": "Fine crystalline powder, available in straight or granulated forms",
+    "color": "White to off-white (one of the whitest in the market)",
+    "particle_size": "85% pass 200 mesh",
+    "moisture": "Maximum 0.3% (Loss on Drying at 105°C)",
+    "ph_value": "2.0-2.5 (1% aqueous solution)",
+    "assay": "99.0-101.0% (by HPLC)",
+    "heavy_metals": {
+      "lead": "< 0.5 ppm",
+      "arsenic": "< 0.5 ppm",
+      "mercury": "< 0.1 ppm",
+      "cadmium": "< 0.5 ppm"
+    },
+    "microbiological": {
+      "total_plate_count": "< 100 CFU/g",
+      "yeast_mold": "< 10 CFU/g",
+      "e_coli": "Absent in 10g",
+      "salmonella": "Absent in 25g",
+      "staphylococcus_aureus": "Absent in 10g"
+    }
+  },
+  "cas_number": "50-81-7",
+  "einecs_number": "200-066-2",
+  "botanical_name": null,
+  "grade": ["USP Grade", "BP Grade", "Pharmaceutical Grade", "Food Grade", "Dietary Supplement Grade"],
+  "supplier": {
+    "name": "DSM-Firmenich",
+    "company": "DSM-Firmenich AG",
+    "country": "Netherlands (Global HQ) / Switzerland (Operations)",
+    "manufacturing_location": "Dalry, Scotland, United Kingdom",
+    "contact": {
+      "phone": "+1 888 373 5236",
+      "email": "info@dsm.com",
+      "website": "https://www.dsm-firmenich.com/human-nutrition"
+    },
+    "certifications": ["ISO 9001", "ISO 14001", "GMP", "FSSC 22000", "IFS Food"]
+  },
+  "certifications": ["Organic Certified", "Kosher Certified", "Halal Certified", "Vegan", "Non-GMO Verified", "GMP", "USP/BP Certified", "CEP Available"],
+  "regulatory_status": {
+    "fda": "GRAS - Generally Recognized as Safe, FDA approved food additive",
+    "efsa": "Approved as food additive (E300)",
+    "novel_food": "Not applicable - traditional use",
+    "health_claims": "Supports immune function, acts as antioxidant, supports collagen formation"
+  },
+  "allergen_information": "Free from major allergens. Manufactured without milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, or soy. Non-GMO verified.",
+  "gmo_status": "Non-GMO Verified - produced from non-GMO corn sugar with complete field traceability",
+  "applications": [
+    "Pharmaceutical tablets and capsules",
+    "Dietary supplement formulations",
+    "Fortified beverages and functional drinks",
+    "Fortified foods (cereals, juices, energy bars)",
+    "Cosmetic and skincare formulations",
+    "Sports nutrition products",
+    "Multivitamin and mineral formulations",
+    "Direct compression tablets",
+    "Injectable pharmaceutical formulations",
+    "Functional food bars and products"
+  ],
+  "solubility": "Soluble in water (approximately 330 g/L at 20°C), slightly soluble in ethanol",
+  "storage_conditions": "Store in a cool, dry place at temperatures below 25°C. Keep container tightly closed and protected from light, heat, and moisture. Avoid exposure to iron and copper salts.",
+  "shelf_life": "36 months from date of manufacture when stored under recommended conditions",
+  "packaging_options": [
+    "25 kg fiber drums with PE liner",
+    "20 kg cartons",
+    "10 kg aluminum foil bags",
+    "5 kg bags",
+    "1 kg bags",
+    "Custom packaging available upon request"
+  ],
+  "commercial_information": {
+    "minimum_order_quantity": "500 kg",
+    "price_range": "Contact DSM for quotation",
+    "lead_time": "2-4 weeks",
+    "available_regions": ["Global - available worldwide"],
+    "payment_terms": "Net 30-60 days for qualified buyers"
+  },
+  "documents": {
+    "coa": "Certificate of Analysis provided with each batch",
+    "sds": "Safety Data Sheet available",
+    "specs": "Detailed product specifications (USP/BP/FCC)",
+    "certifications": "Organic, Kosher, Halal, GMP, ISO, CEP certificates",
+    "regulatory": "Chemical Expertise Protocol (CEP), USDMF, FDA GRAS documentation available"
+  },
+  "technical_data": {
+    "recommended_dosage": "75-200 mg per day (adults)",
+    "bioavailability": "High - rapidly absorbed in small intestine",
+    "stability": "Excellent thermal stability; protected from light and heat",
+    "compatibility": "Compatible with most dietary supplement and pharmaceutical formulations",
+    "advantages": "Exceptional purity, lowest carbon footprint, superior whiteness, regulatory pre-approved"
+  },
+  "images": [
+    "quali-c-powder.jpg",
+    "dsmfirmenich-logo.png",
+    "organic-certificate.pdf",
+    "manufacturing-facility.jpg"
+  ],
+  "manufacturing_process": "Produced via fermentation of non-GMO corn sugar using proprietary microbial fermentation technology. The process involves controlled fermentation, concentration, crystallization, micronization, and quality-controlled milling under strict GMP conditions.",
+  "quality_control": "Every batch undergoes rigorous HPLC analysis, heavy metals testing (ICP-MS), microbiological testing, moisture analysis, and particle size distribution verification. Stability testing is conducted regularly.",
+  "sustainability": "Manufactured at an ISO 14001 certified facility with focus on environmental management. Features 49% lower carbon footprint than average suppliers. Raw materials (corn) are sourced from traceable, non-GMO suppliers. Water usage and waste management are optimized for environmental responsibility."
+}

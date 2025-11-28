@@ -1,0 +1,132 @@
+{
+  "id": "OMEGA-001-FISH",
+  "name": "Omega-3 EPA/DHA Fish Oil Concentrate (IFOS Certified)",
+  "brand": "IFOS Certified (Multiple Suppliers)",
+  "type": "Branded Ingredient",
+  "categories": ["Omega-3 Fatty Acids", "Fish Oil", "Dietary Supplements", "Cardiovascular Health", "Marine Oils"],
+  "description": {
+    "short": "Premium IFOS-certified fish oil concentrate with standardized EPA and DHA content, tested for purity, potency, and freshness. Meets the world's highest standards for contaminant screening and omega-3 authenticity.",
+    "full": "This premium-grade omega-3 fish oil concentrate represents the highest quality standard in marine omega-3 supplementation, as verified by International Fish Oil Standards (IFOS) third-party certification. IFOS is the only independent testing and certification program globally recognized for fish oil quality, setting world-leading standards for purity, potency, and freshness that often exceed regulatory requirements. Fish oil concentrate is derived from cold-water fish species including wild-caught anchovy, sardine, and mackerel, processed through advanced molecular distillation and concentration techniques to achieve optimal EPA (eicosapentaenoic acid) and DHA (docosahexaenoic acid) ratios. The concentrate undergoes rigorous testing protocols covering three critical quality dimensions: active ingredient potency verification, comprehensive contaminant screening, and oxidation stability assessment. IFOS testing verifies EPA and DHA content against label claims, ensuring no product dilution or inaccurate labeling. Purity testing screens for harmful contaminants including heavy metals (mercury, lead, arsenic, cadmium), PCBs (polychlorinated biphenyls), dioxins, and other persistent organic pollutants at levels far below regulatory limits—often half the allowable EU and international maximums. The IFOS 5-star rating, the highest possible certification, requires peroxide values ≤5 meq/kg, anisidine values ≤20, and total oxidation (TOTOX) values ≤26, ensuring exceptional freshness and stability. The concentrate is available in triglyceride and ethyl ester forms, with typical EPA/DHA ratios ranging from 2:1 to 3:2 depending on fish species and processing methods. Applications span cardiovascular health supplements, prenatal and postnatal formulations, cognitive support products, joint health formulations, and professional sports nutrition. The product provides essential omega-3 fatty acids that support heart health, brain function, immune response, and inflammatory balance through their integration into cell membranes and modulation of eicosanoid production."
+  },
+  "specifications": {
+    "epa_content": "300-500 mg per 1000 mg serving (30-50%)",
+    "dha_content": "200-400 mg per 1000 mg serving (20-40%)",
+    "form": "Soft gel capsules or liquid concentrate",
+    "color": "Golden to amber yellow",
+    "odor": "Slight fish or ocean scent",
+    "appearance": "Clear to slightly turbid liquid",
+    "molecular_form": "Triglyceride or Ethyl Ester",
+    "peroxide_value": "≤ 5 meq/kg (IFOS 5-star standard)",
+    "anisidine_value": "≤ 20 (IFOS 5-star standard)",
+    "totox_value": "≤ 26 (IFOS 5-star standard)",
+    "heavy_metals": {
+      "mercury": "< 0.1 ppm",
+      "lead": "< 0.5 ppm",
+      "arsenic": "< 0.5 ppm",
+      "cadmium": "< 0.5 ppm"
+    },
+    "contaminants": {
+      "pcbs_total": "≤ 0.09 ppm (GOED limit, half of EU standard)",
+      "dioxins": "< 1 ppm TEQ",
+      "pesticides": "Compliant with residue standards"
+    },
+    "microbiological": {
+      "total_plate_count": "< 1,000 CFU/g",
+      "yeast_mold": "< 100 CFU/g",
+      "e_coli": "Absent in 10g",
+      "salmonella": "Absent in 25g"
+    },
+    "label_claim_accuracy": "≥ 95% compliance verified"
+  },
+  "cas_number": null,
+  "einecs_number": null,
+  "botanical_name": "Fish oil derived from Engraulis ringens, Sardinops sagax, and Scomber species",
+  "grade": ["Food Grade", "Pharmaceutical Grade", "Dietary Supplement Grade", "IFOS Certified"],
+  "supplier": {
+    "name": "IFOS Certified Suppliers (Multiple)",
+    "company": "SGS Nutrasource (Certification Body)",
+    "country": "Multiple - Norway, Peru, Iceland, Canada",
+    "manufacturing_location": "Various - Nordic countries primary source",
+    "contact": {
+      "phone": "Contact individual suppliers",
+      "email": "Contact for quotation",
+      "website": "https://certifications.nutrasource.ca/about/how-certifications-work/ifos"
+    },
+    "certifications": ["IFOS Certified", "GMP", "ISO 9001", "FSSC 22000", "Kosher", "Halal", "MSC (Marine Stewardship Council)"]
+  },
+  "certifications": ["IFOS 5-Star Certified", "GMP", "ISO 9001:2015", "FSSC 22000", "Kosher", "Halal", "Non-GMO", "MSC (Marine Stewardship Council)", "GRAS"],
+  "regulatory_status": {
+    "fda": "GRAS - Generally Recognized as Safe for omega-3 fatty acids",
+    "efsa": "Approved food ingredient",
+    "novel_food": "Not applicable - traditional use",
+    "health_claims": "Supports cardiovascular health, supports brain health, supports eye health, supports joint health (structure/function claims)"
+  },
+  "allergen_information": "Contains fish. May contain traces of crustacean shellfish. Free from milk, eggs, tree nuts, peanuts, wheat, soy, and sesame. Not suitable for fish/shellfish allergic individuals.",
+  "gmo_status": "Non-GMO (naturally derived from fish)",
+  "applications": [
+    "Cardiovascular health supplements",
+    "Omega-3 dietary supplements (triglyceride forms)",
+    "Prenatal and postnatal vitamins",
+    "Cognitive and brain health formulations",
+    "Joint health and mobility supplements",
+    "Sports nutrition and recovery products",
+    "Professional athletic supplements",
+    "Eye health formulations",
+    "Inflammatory balance supplements",
+    "Functional foods fortification",
+    "Pharmaceutical formulations"
+  ],
+  "solubility": "Oil-soluble; dispersible in lipophilic solvents and fats. Not water-soluble.",
+  "storage_conditions": "Store in cool, dark conditions at temperatures 15-25°C. Protect from light, oxygen, and heat. Store in amber or opaque bottles. Refrigerate after opening to slow oxidation. Nitrogen-flushed packaging recommended for extended shelf life.",
+  "shelf_life": "24-36 months from manufacture when stored properly in light-protected, nitrogen-flushed packaging",
+  "packaging_options": [
+    "500 mL amber glass bottles",
+    "1 liter amber glass bottles",
+    "Soft gel capsule format (250-1000 mg per capsule)",
+    "5-liter food-grade containers",
+    "Bulk oil tanks",
+    "Nitrogen-flushed aluminum bags"
+  ],
+  "commercial_information": {
+    "minimum_order_quantity": "50-100 kg for bulk oil; 1000 units for capsules",
+    "price_range": "Contact for quotation - Premium IFOS certified pricing",
+    "lead_time": "3-6 weeks depending on supplier",
+    "available_regions": ["North America", "Europe", "Asia Pacific", "Global"],
+    "payment_terms": "Net 30-60 days for approved accounts"
+  },
+  "documents": {
+    "coa": "Certificate of Analysis with IFOS certification results",
+    "sds": "Safety Data Sheet (MSDS)",
+    "specs": "IFOS certification report with test results",
+    "certifications": "IFOS Certificate, GMP, ISO, Kosher, Halal, MSC certificates",
+    "regulatory": "GRAS documentation, regulatory support files",
+    "ifos_certificate": "Official IFOS test report showing 5-star rating"
+  },
+  "technical_data": {
+    "recommended_dosage": "1000-3000 mg per day (providing 600-2000 mg combined EPA+DHA)",
+    "bioavailability": "Triglyceride form: 60-70% absorption; Ethyl Ester form: 40-50% absorption",
+    "stability": "Excellent when protected from light, heat, and oxygen",
+    "compatibility": "Compatible with vitamin D, astaxanthin, and other complementary ingredients. May enhance absorption with fat-soluble vitamins.",
+    "oxidation_sensitivity": "Sensitive to oxidation - requires protective storage and possibly anti-oxidant addition",
+    "epa_dha_ratio": "Typically 1.5:1 to 2:1 depending on fish species"
+  },
+  "images": [
+    "fish_oil_bottle_amber_glass.jpg",
+    "ifos_certification_badge.png",
+    "softgel_capsules.jpg",
+    "ifos_test_report.pdf",
+    "molecular_structure_epa_dha.png"
+  ],
+  "manufacturing_process": "Cold-water fish (anchovy, sardine, mackerel) are processed using advanced cold-pressing or solvent extraction methods followed by molecular distillation to concentrate EPA and DHA. The concentrate is refined to remove contaminants, purified through winterization to remove phospholipids and cholesterol, and standardized to achieve precise EPA/DHA ratios. Encapsulation in soft gels or bottling in amber containers with nitrogen flushing preserves freshness.",
+  "quality_control": "Every batch undergoes IFOS testing protocol covering peroxide value, anisidine value, TOTOX, heavy metals (ICP-MS), PCBs and dioxins (GC-MS), pesticide residues, label claim verification by HPLC, and microbiological testing. Oxidation stability testing performed.",
+  "sustainability": "Sourced from sustainable, MSC-certified fisheries with responsible management practices. Many suppliers employ by-catch reduction methods and ocean conservation initiatives.",
+  "key_benefits": [
+    "Highest purity standards through IFOS 5-star certification",
+    "Independently verified EPA and DHA content",
+    "Heavy contaminant screening below regulatory limits",
+    "Verified freshness and oxidation stability",
+    "Supports cardiovascular, cognitive, and joint health",
+    "Professional-grade quality for sports nutrition"
+  ],
+  "competitive_advantages": "IFOS certification represents the world's highest voluntary fish oil quality standard, exceeding regulatory requirements. 5-star rating guarantees purity, potency, and freshness that competitors often cannot match. Third-party verification provides unbiased quality assurance."
+}

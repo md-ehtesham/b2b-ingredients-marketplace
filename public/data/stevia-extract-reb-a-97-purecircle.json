@@ -1,0 +1,144 @@
+{
+  "id": "SWEE-001-PRC",
+  "name": "Stevia Extract Reb-A 97% (PureCircle)",
+  "brand": "PureCircle",
+  "type": "Branded Sweetener Ingredient",
+  "categories": ["Sweeteners", "Natural Sweeteners", "Zero-Calorie Ingredients", "Dietary Supplements", "Functional Foods", "Beverages"],
+  "description": {
+    "short": "Premium stevia extract standardized to 97% Rebaudioside-A from PureCircle, a leading natural zero-calorie sweetener with superior taste profile and clean label appeal for food and beverage applications.",
+    "full": "PureCircle Stevia Extract Reb-A 97% is a premium, branded natural sweetener derived from the leaves of Stevia rebaudiana Bertoni plant. Standardized to contain a minimum of 97% Rebaudioside-A (also known as Reb A), the most desirable and sweet-tasting compound among stevia glycosides, this ingredient represents the pinnacle of stevia sweetener technology. Produced through proprietary extraction and purification processes, this extract delivers exceptional sweetness intensity (approximately 250-300 times sweeter than sucrose) with minimal aftertaste—a significant advancement over earlier stevia generations that exhibited bitter or licorice-like off-flavors. The ingredient is manufactured by PureCircle Limited (now acquired by Ingredion Incorporated), a Switzerland-based company with decades of expertise in stevia production and a global network of cultivation partnerships. Each batch is produced under strict GMP (Good Manufacturing Practices) and ISO standards, with comprehensive quality testing including HPLC analysis for glycoside profile, heavy metals screening, pesticide residue analysis, and microbiological purity testing. The product meets regulatory requirements across major markets including North America (FDA GRAS), Europe (E960 food additive approved), and Asia-Pacific regions. With zero calories, zero glycemic index, and suitability for various dietary needs (vegan, diabetic-friendly, ketogenic), Stevia Reb-A 97% is increasingly the preferred choice for premium beverage manufacturers, food companies, and nutraceutical brands seeking clean label sweetening solutions. The ingredient dissolves readily in aqueous systems and exhibits excellent stability across a wide pH range (3-9), making it suitable for carbonated beverages, juices, smoothies, dairy products, confectionery, tabletop sweetener formulations, and dietary supplements. Superior taste profile, natural origin, and regulatory acceptance position this ingredient as the gold standard for stevia-sweetened products in the global market."
+  },
+  "specifications": {
+    "rebaudioside_a": "≥ 97.0% (by HPLC)",
+    "rebaudioside_d": "≤ 1.5%",
+    "rebaudioside_e": "≤ 0.5%",
+    "stevioside": "≤ 1.0%",
+    "other_glycosides": "≤ 0.5%",
+    "form": "Fine, free-flowing powder or beige crystalline substance",
+    "color": "White to off-white",
+    "odor": "Characteristic (slight herbal/plant aroma)",
+    "taste": "Sweet with minimal aftertaste",
+    "particle_size": "NLT 85% pass 60 mesh",
+    "moisture": "≤ 5.0% (Loss on Drying)",
+    "ash": "≤ 2.0% (Sulfated Ash)",
+    "bulk_density": "0.45-0.65 g/mL",
+    "sweetness_profile": "250-300× sweeter than sucrose",
+    "calories": "0 kcal/g (essentially calorie-free)",
+    "heavy_metals": {
+      "lead": "≤ 1 ppm",
+      "arsenic": "≤ 0.5 ppm",
+      "mercury": "≤ 0.1 ppm",
+      "cadmium": "≤ 0.5 ppm"
+    },
+    "pesticide_residues": "Compliant with EC 396/2005 and EPA standards",
+    "microbiological": {
+      "total_plate_count": "≤ 1,000 CFU/g",
+      "yeast_mold": "≤ 100 CFU/g",
+      "e_coli": "Absent in 10g",
+      "salmonella": "Absent in 25g",
+      "staphylococcus_aureus": "Absent in 10g"
+    },
+    "solvents_residues": "USP <467> compliant"
+  },
+  "cas_number": "58543-16-1",
+  "einecs_number": null,
+  "botanical_name": "Stevia rebaudiana Bertoni",
+  "grade": ["Food Grade", "Beverage Grade", "Supplement Grade", "Pharmaceutical Grade"],
+  "supplier": {
+    "name": "PureCircle Limited / Ingredion Incorporated",
+    "company": "Ingredion Incorporated (PureCircle Division)",
+    "country": "United States / Switzerland",
+    "manufacturing_location": "Multiple facilities: Paraguay (primary cultivation), North America, Europe",
+    "contact": {
+      "phone": "+1 888-723-7842",
+      "email": "info@purecircle.com",
+      "website": "https://www.purecircle.com"
+    },
+    "certifications": ["GMP", "ISO 9001:2015", "ISO 22000:2018", "FSSC 22000", "Kosher", "Halal", "Organic Certified"]
+  },
+  "certifications": ["FDA GRAS (GRN 000221)", "EU Food Additive E960", "Kosher (OK Kosher)", "Halal (HFCE certified)", "Organic (USDA/EU)", "Non-GMO Project Verified", "Vegan", "ISO 9001", "ISO 22000", "GMP"],
+  "regulatory_status": {
+    "fda": "Generally Recognized as Safe (GRAS) - GRN 000221",
+    "efsa": "Approved as food additive E960 - ADI not specified",
+    "novel_food": "Not applicable - approved in major markets",
+    "health_claims": "Zero calories, zero sugar, zero glycemic impact, supports blood sugar management",
+    "acceptable_daily_intake": "No ADI established (deemed safe)",
+    "jurisdictions": "Approved in 60+ countries globally"
+  },
+  "allergen_information": "Free from major allergens. Does not contain milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, sesame, or soy. May contain traces of plant material. Suitable for persons with celiac disease.",
+  "gmo_status": "Non-GMO (Stevia rebaudiana is not genetically modified)",
+  "applications": [
+    "Carbonated soft drinks and sodas",
+    "Juice and juice-based beverages",
+    "Ready-to-drink tea and coffee beverages",
+    "Sports and energy drinks",
+    "Functional beverages and protein drinks",
+    "Dairy products (yogurt, milk, kefir, puddings)",
+    "Confectionery and candy formulations",
+    "Baked goods and grain products",
+    "Ice cream and frozen desserts",
+    "Tabletop sweetener products",
+    "Nutritional supplements and vitamin formulations",
+    "Oral care products (toothpaste, mouthwash)",
+    "Pharmaceutical syrups and formulations",
+    "Dietary supplements (tablets, capsules, powders)"
+  ],
+  "solubility": "Soluble in water (approximately 95% w/v at 20°C), ethanol, and aqueous solutions. Insoluble in pure oils. Enhanced solubility in warm water and alcohol-water mixtures.",
+  "storage_conditions": "Store in a cool, dry place at temperatures below 25°C (preferably 15-25°C). Keep container tightly sealed in a light-resistant environment. Protect from moisture, humidity, and direct sunlight. Use desiccant packets in storage containers when exposed to humid conditions.",
+  "shelf_life": "36 months from date of manufacture when stored under recommended conditions in unopened original packaging",
+  "packaging_options": [
+    "25 kg fiber drums with PE liner and desiccant",
+    "20 kg multi-wall kraft paper bags with PE inner liner",
+    "10 kg cartons with inner PE bags",
+    "5 kg aluminum foil bags (nitrogen flushed)",
+    "1 kg glass jars for reference standards",
+    "Custom packaging available upon request"
+  ],
+  "commercial_information": {
+    "minimum_order_quantity": "100 kg",
+    "price_range": "Premium pricing (approximately $150-300 USD per kg depending on volume and purity)",
+    "lead_time": "2-4 weeks for standard orders",
+    "available_regions": ["North America", "Europe", "Asia-Pacific", "Latin America", "Global distribution available"],
+    "payment_terms": "Net 30-60 days for qualified buyers. COD or advance payment for new customers",
+    "discounts": "Volume discounts available for orders exceeding 500 kg"
+  },
+  "documents": {
+    "coa": "Certificate of Analysis provided with each shipment including HPLC chromatogram",
+    "sds": "Safety Data Sheet (MSDS) compliant with GHS",
+    "specs": "Detailed product specification sheet with technical parameters",
+    "certifications": "FDA GRAS notification, EU E960 approval, Organic certificates, Kosher, Halal",
+    "regulatory": "Regulatory dossier, food additive notifications, import/export documentation",
+    "technical_data": "Solubility curves, stability studies, formulation guidance, taste profile assessment"
+  },
+  "technical_data": {
+    "recommended_dosage": "50-500 mg per serving (varies by application)",
+    "sensory_profile": "Sweet taste with minimal aftertaste (superior to earlier stevia generations)",
+    "sweetness_potency": "250-300 times sweeter than sucrose",
+    "glycemic_index": "0 - Zero impact on blood sugar",
+    "bioavailability": "Not absorbed in the human digestive tract; excreted unchanged",
+    "stability": "Stable across pH 3-9; excellent heat stability up to 150°C (302°F)",
+    "compatibility": "Compatible with most food ingredients; some minor interactions with certain tannins",
+    "taste_onset": "Rapid (immediate sweetness perception)",
+    "taste_duration": "Long-lasting sweetness with clean finish"
+  },
+  "images": [
+    "stevia_extract_powder.jpg",
+    "reb_a_structure.png",
+    "hplc_chromatogram.png",
+    "purecircle_certification.pdf",
+    "gras_notification.pdf",
+    "taste_profile_comparison.jpg"
+  ],
+  "manufacturing_process": "Stevia rebaudiana leaves are cultivated in Paraguay under controlled agricultural conditions, harvested at optimal glycoside content, cleaned, and dried. The leaves undergo multi-stage extraction using food-grade water and approved solvents. The raw extract is concentrated through evaporation and purified via crystallization and chromatographic separation to isolate Rebaudioside-A. The purified product is dried, milled, and standardized to achieve ≥97% Reb-A content. Final product undergoes comprehensive quality testing and packaging under GMP-certified facilities.",
+  "quality_control": "Every batch undergoes rigorous testing including HPLC fingerprinting for all glycosides, heavy metals analysis (ICP-MS), pesticide residue screening (GC-MS/LC-MS), microbiological testing (aerobic plate count, yeast/mold, pathogens), moisture analysis (Karl Fischer), and sensory evaluation. Stability testing conducted under accelerated conditions.",
+  "sustainability": "PureCircle partners with Paraguayan farmers on sustainable cultivation practices emphasizing soil health, water conservation, and biodiversity. Facilities certified ISO 14001 for environmental management. Carbon-neutral production initiatives and fair-trade practices in supply chain.",
+  "sensory_characteristics": [
+    "Sweet taste profile (250-300× sucrose sweetness)",
+    "Minimal aftertaste compared to other stevia products",
+    "Clean finish without bitter or licorice notes",
+    "Rapid taste onset (within 1-2 seconds)",
+    "No cooling sensation or mouthfeel effects",
+    "Compatible with natural flavor systems"
+  ],
+  "market_position": "Premium branded stevia ingredient trusted by leading beverage and food manufacturers globally. PureCircle's proprietary cultivation and extraction technology delivers superior taste profile and consistent quality."
+}

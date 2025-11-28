@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+
+# High priority pages
+Allow: /category/
+Allow: /certification/
+Allow: /ingredient/
+
+# Sitemap
+Sitemap: https://ingredientshub.com/sitemap.xml
+
+# Crawl delay
+Crawl-delay: 1

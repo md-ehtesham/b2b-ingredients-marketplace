@@ -1,0 +1,132 @@
+{
+  "id": "SPEC-001-PEP",
+  "name": "Peptan Marine Collagen Peptides",
+  "brand": "Rousselot Peptan",
+  "type": "Specialty Protein",
+  "categories": ["Specialty Proteins", "Marine Collagen", "Beauty & Wellness", "Sports Nutrition", "Functional Ingredients"],
+  "description": {
+    "short": "Premium MSC-certified marine collagen peptides derived from wild-caught white fish, featuring 57% bioavailability as free amino acids with high absorption rates and neutral taste for seamless ingredient integration.",
+    "full": "Peptan Marine is Rousselot's flagship specialty protein ingredient, derived from 100% wild-caught marine white fish and certified by the Marine Stewardship Council (MSC) for sustainable sourcing. This premium collagen peptide represents the global standard for quality, versatility, and bioavailability in marine-derived protein applications. Manufactured by Rousselot in state-of-the-art certified facilities in France, Peptan Marine undergoes proprietary hydrolyzation processes that break down native collagen into bioactive peptides with optimized molecular weight for superior absorption. Upon consumption, Peptan Marine demonstrates exceptional bioavailability with approximately 57% conversion into free amino acids and 43% into bioactive di-peptides and tri-peptides, enabling efficient transport to target tissues including skin, joints, and connective tissues. Hydroxyproline (Hyp) serves as a key biomarker for collagen uptake, with clinical studies demonstrating significant levels of free Hyp in plasma following supplementation, confirming consistent bioavailability across different molecular weight ranges. The ingredient features neutral taste and odor, instant solubility in water and various beverage matrices, and exceptional dispersibility without grittiness or off-flavors. Peptan Marine is non-GMO, free from synthetic additives, and complies with all EU and US regulatory requirements including strict standards for antibiotics, hormones, heavy metals, and toxins. The product holds IFS and HACCP production certifications and is suitable for diverse applications spanning sports nutrition supplements, anti-aging beauty products, bone health formulations, collagen-boosting functional beverages, and joint support supplements targeting active populations and beauty-from-within consumer segments."
+  },
+  "specifications": {
+    "purity": "94-98% collagen peptides (dry matter)",
+    "form": "Fine powder",
+    "color": "Off-white to pale yellow",
+    "particle_size": "90% pass 40 mesh",
+    "moisture": "Maximum 8.0%",
+    "ph_value": "3.0-5.5 (1% solution)",
+    "assay": "Total protein content 90-98% (dry basis)",
+    "hydroxyproline_content": "10-12% (marker for collagen origin)",
+    "molecular_weight": "2,000-5,000 Daltons (optimized range)",
+    "heavy_metals": {
+      "lead": "< 0.5 ppm",
+      "arsenic": "< 0.5 ppm",
+      "mercury": "< 0.1 ppm",
+      "cadmium": "< 0.5 ppm"
+    },
+    "microbiological": {
+      "total_plate_count": "< 1,000 CFU/g",
+      "yeast_mold": "< 100 CFU/g",
+      "e_coli": "Negative",
+      "salmonella": "Negative",
+      "staphylococcus_aureus": "Negative"
+    }
+  },
+  "cas_number": null,
+  "einecs_number": null,
+  "botanical_name": null,
+  "grade": ["Food Grade", "Cosmetic Grade", "Sports Nutrition Grade", "Pharmaceutical Grade"],
+  "supplier": {
+    "name": "Rousselot",
+    "company": "Rousselot (part of Darling Ingredients)",
+    "country": "France",
+    "manufacturing_location": "Rheinfelden, France; Additional facilities in Europe",
+    "contact": {
+      "phone": "+33 (0) 3 89 64 54 54",
+      "email": "contact@rousselot.com",
+      "website": "https://www.rousselot.com"
+    },
+    "certifications": ["MSC Certified", "ISO 9001", "ISO 14001", "FSSC 22000", "IFS Food", "HACCP", "GMP"]
+  },
+  "certifications": ["MSC Certified (Marine Stewardship Council)", "Kosher", "Halal", "Non-GMO", "Vegan", "Gluten-Free", "GMP", "FSSC 22000", "IFS Food"],
+  "regulatory_status": {
+    "fda": "GRAS (Generally Recognized as Safe)",
+    "efsa": "Approved for food and sports nutrition applications",
+    "novel_food": "Not applicable - established ingredient with long history of use",
+    "health_claims": "Supports skin elasticity, promotes joint health, supports bone density, enhances skin hydration"
+  },
+  "allergen_information": "Free from major allergens. Contains fish-derived protein. Does not contain milk, eggs, shellfish, tree nuts, peanuts, wheat, or soy. Suitable for individuals with dairy allergies.",
+  "gmo_status": "Non-GMO (derived from wild-caught fish via traditional hydrolysis)",
+  "applications": [
+    "Anti-aging beauty supplements and skin health formulations",
+    "Sports nutrition and recovery products",
+    "Joint health and mobility support supplements",
+    "Bone health and osteoporosis prevention formulations",
+    "Collagen-boosting functional beverages and ready-to-drink shakes",
+    "Hair, skin, and nail health supplements",
+    "Wound healing and tissue repair applications",
+    "Cosmetic and skincare formulations",
+    "Medical nutrition and clinical applications",
+    "Functional food bars and snacks",
+    "Beauty collagen drinks and powders",
+    "Hydration and electrolyte beverage enhancement"
+  ],
+  "solubility": "Highly soluble in water at room temperature, cold water dispersible, excellent solubility in milk, juice, and beverage matrices with neutral taste",
+  "storage_conditions": "Store in a cool, dry place at temperatures below 25°C. Keep container tightly sealed. Protect from moisture, direct sunlight, and humid environments.",
+  "shelf_life": "36 months from date of manufacture when stored under recommended conditions in unopened, sealed packaging",
+  "packaging_options": [
+    "25 kg fiber drums with PE liner",
+    "20 kg cartons with PE inner bags",
+    "10 kg aluminum bags (nitrogen flushed)",
+    "5 kg bags",
+    "1 kg sample bags",
+    "Custom packaging available upon request"
+  ],
+  "commercial_information": {
+    "minimum_order_quantity": "50 kg",
+    "price_range": "Premium pricing - contact for quotation",
+    "lead_time": "2-4 weeks for standard orders",
+    "available_regions": ["Europe", "North America", "Asia Pacific", "Global - available worldwide"],
+    "payment_terms": "Net 30-60 days for established accounts, deposits for new customers"
+  },
+  "documents": {
+    "coa": "Certificate of Analysis provided with each batch including HPLC verification",
+    "sds": "Safety Data Sheet (MSDS) available",
+    "specs": "Complete technical specification sheet and product data sheet",
+    "certifications": "MSC, Kosher, Halal, ISO, FSSC 22000, IFS Food certificates",
+    "regulatory": "GRAS documentation, regulatory dossiers, novel food status confirmation",
+    "clinical_studies": "Published clinical research on bioavailability and efficacy available"
+  },
+  "technical_data": {
+    "recommended_dosage": "5-15 grams per day (typical range); 10 grams daily for general health support",
+    "bioavailability": "Highly bioavailable - 57% free amino acids, 43% di and tri-peptides upon digestion",
+    "stability": "Stable under normal storage conditions; hygroscopic - protect from moisture",
+    "compatibility": "Compatible with vitamins, minerals, and functional ingredients; excellent organoleptic profile"
+  },
+  "images": [
+    "peptan_marine_powder.jpg",
+    "msc_certification.png",
+    "bioavailability_research.pdf",
+    "amino_acid_profile_chart.png"
+  ],
+  "manufacturing_process": "Wild-caught fish (white fish species) are processed to isolate skin and bone components rich in native collagen. Collagen undergoes controlled enzymatic hydrolysis using food-grade enzymes, followed by filtration, concentration, spray-drying at optimized temperatures to preserve bioactivity, and micronization to achieve consistent particle size.",
+  "quality_control": "Every batch undergoes rigorous testing including protein assay, amino acid profile verification, hydroxyproline content analysis, heavy metals screening (ICP-MS), microbiological testing, endotoxin verification, and stability testing to guarantee potency and purity.",
+  "sustainability": "MSC-certified sustainable fishing practices ensure marine ecosystem protection. Manufacturing facilities operate under ISO 14001 environmental management standards with carbon footprint reduction initiatives.",
+  "bioactive_peptides": [
+    "Collagen Peptides (hydrolyzed collagen)",
+    "Hydroxyproline-containing peptides",
+    "Glycine-rich peptides",
+    "Proline-containing bioactive peptides",
+    "Arginine-containing peptides"
+  ],
+  "amino_acid_profile": {
+    "glycine": "33%",
+    "proline": "12%",
+    "hydroxyproline": "10-12%",
+    "alanine": "11%",
+    "arginine": "8%",
+    "aspartic_acid": "5%",
+    "leucine": "3%",
+    "serine": "4%"
+  }
+}

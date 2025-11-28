@@ -1,0 +1,110 @@
+{
+  "id": "MIN-003-ALB",
+  "name": "Magnesium Bisglycinate Chelate",
+  "brand": "Albion Magnesium Bisglycinate by Albion Minerals",
+  "type": "Branded Ingredient",
+  "categories": ["Minerals", "Chelated Minerals", "Magnesium", "Dietary Supplements", "Muscle & Bone Health"],
+  "description": {
+    "short": "Highly bioavailable chelated magnesium providing superior absorption and tolerability compared to inorganic magnesium sources, manufactured using Albion's proprietary TRAACS technology.",
+    "full": "Albion Magnesium Bisglycinate Chelate is a premium mineral ingredient utilizing Albion's patented TRAACS (The Real Amino Acid Chelate System) technology. This fully reacted amino acid chelate binds magnesium with two glycine amino acids to create a stable organic complex that provides dramatically superior bioavailability and absorption compared to inorganic magnesium sources such as magnesium oxide, magnesium citrate, and magnesium malate. The chelation process creates a neutral-charge complex that allows magnesium to pass through the digestive system intact and be absorbed efficiently in the small intestine without competing with phytates, oxalates, and other absorption inhibitors. With approximately 14-20% elemental magnesium content by weight, this chelate delivers consistent potency in formulations. Albion holds over 100 international patents for its chelation technology, and every batch is manufactured under strict quality control using the TRAACS verification method, guaranteeing quality lot after batch. The product is clinically demonstrated to be significantly easier on the gastrointestinal tract compared to inorganic mineral sources, making it ideal for individuals with sensitive digestion. Available in both standard and buffered formulations, with the buffered version combining magnesium bisglycinate with magnesium oxide to achieve higher elemental magnesium content while maintaining bioavailability. A Taste-Free grade is also available with a water-soluble powder form and most neutral taste profile. Magnesium Bisglycinate Chelate is certified Non-GMO by NSF, Vegan, Kosher Certified, Gluten-Free, and manufactured without soy or dairy. The ingredient is widely used in women's health supplements, muscle and bone health formulations, sleep support products, stress management supplements, and cardiovascular health formulations. It provides excellent performance in direct compression tablets, capsule formulations, and powder blend applications."
+  },
+  "specifications": {
+    "elemental_magnesium": "14-20% (by weight, varies by formulation)",
+    "form": "Fine powder, available in standard and buffered grades",
+    "color": "Off-white to cream-white",
+    "particle_size": "90% through 100 mesh",
+    "moisture": "Maximum 6.0% (Loss on Drying)",
+    "ph_value": "6.5-8.0 (1% aqueous solution)",
+    "assay": "14.0-20.0% elemental magnesium (EDTA titration method)",
+    "heavy_metals": {
+      "lead": "< 2 ppm",
+      "arsenic": "< 1 ppm",
+      "mercury": "< 0.1 ppm",
+      "cadmium": "< 1 ppm"
+    },
+    "microbiological": {
+      "total_plate_count": "< 1,000 CFU/g",
+      "yeast_mold": "< 100 CFU/g",
+      "e_coli": "Negative",
+      "salmonella": "Negative"
+    }
+  },
+  "cas_number": "14783-48-7",
+  "einecs_number": null,
+  "botanical_name": null,
+  "grade": ["Food Grade", "Pharmaceutical Grade", "Dietary Supplement Grade", "Buffered Grade", "Taste-Free Grade"],
+  "supplier": {
+    "name": "Balchem Corporation - Albion Minerals Division",
+    "company": "Balchem Human Nutrition & Health",
+    "country": "United States",
+    "manufacturing_location": "Ogden, Utah, USA",
+    "contact": {
+      "phone": "+1 845-326-5600",
+      "email": "hnh@balchem.com",
+      "website": "https://balchem.com/hnh/mn/albion-minerals/"
+    },
+    "certifications": ["ISO 9001", "ISO 14001", "GMP", "FSSC 22000", "NSF", "Kosher", "Halal"]
+  },
+  "certifications": ["TRAACS Certified", "Kosher Certified", "Halal Certified", "Non-GMO Verified (NSF)", "Vegan Certified", "Gluten-Free", "Soy-Free", "Dairy-Free", "GMP Certified"],
+  "regulatory_status": {
+    "fda": "GRAS - affirmed for use in foods and dietary supplements",
+    "efsa": "Approved as food ingredient",
+    "novel_food": "Not applicable",
+    "health_claims": "Supports muscle function, supports bone health, supports energy production, supports nervous system health"
+  },
+  "allergen_information": "Free from major allergens. Gluten-free, dairy-free, soy-free. Suitable for vegetarians and vegans. Non-GMO verified.",
+  "gmo_status": "Non-GMO Verified by NSF",
+  "applications": [
+    "Women's health and menopause support supplements",
+    "Muscle and bone health formulations",
+    "Sleep support and relaxation supplements",
+    "Stress management and anxiety support products",
+    "Cardiovascular health formulations",
+    "Athletic performance and recovery products",
+    "Multivitamin and multimineral formulations",
+    "Prenatal and postnatal supplements",
+    "Magnesium-specific supplement tablets and capsules",
+    "Functional beverages and fortified foods",
+    "Dietary supplement powders and drink mixes"
+  ],
+  "solubility": "Soluble in water (increases with temperature)",
+  "storage_conditions": "Store in a cool, dry place below 25°C. Keep container tightly sealed. Protect from moisture. Storage in airtight containers recommended.",
+  "shelf_life": "24-36 months from date of manufacture when stored properly",
+  "packaging_options": [
+    "25 kg fiber drums with PE liner",
+    "10 kg cartons with PE bags",
+    "5 kg bags",
+    "1 kg aluminum foil bags",
+    "Custom packaging available"
+  ],
+  "commercial_information": {
+    "minimum_order_quantity": "50 kg",
+    "price_range": "Premium pricing - contact for quotation",
+    "lead_time": "3-5 weeks",
+    "available_regions": ["North America", "Europe", "Asia Pacific", "Global"],
+    "payment_terms": "Net 30-60 days for qualified buyers"
+  },
+  "documents": {
+    "coa": "Certificate of Analysis with elemental magnesium assay",
+    "sds": "Safety Data Sheet available",
+    "specs": "Complete product specifications",
+    "certifications": "TRAACS, Kosher, Halal, NSF Non-GMO, Vegan certificates",
+    "regulatory": "GRAS affirmation, regulatory support documentation"
+  },
+  "technical_data": {
+    "recommended_dosage": "200-400 mg elemental magnesium per day (adults)",
+    "bioavailability": "High bioavailability - superior absorption compared to inorganic sources",
+    "stability": "Stable under normal storage conditions",
+    "compatibility": "Compatible with vitamins, minerals, and other supplement ingredients",
+    "advantages": "Gentle on gastrointestinal tract, no osmotic laxative effect, excellent taste profile in buffered/taste-free forms"
+  },
+  "images": [
+    "magnesium-bisglycinate-powder.jpg",
+    "albion-logo.png",
+    "traacs-certification-diagram.png",
+    "chelation-technology-info.pdf"
+  ],
+  "manufacturing_process": "Patented chelation process combining magnesium with glycine amino acids under controlled conditions to form stable organic complex. Buffered version combines the chelate with magnesium oxide. Taste-Free grade is specially formulated for neutral taste profile.",
+  "quality_control": "Each batch verified using TRAACS quality control method, magnesium assay by EDTA titration or atomic absorption spectroscopy, heavy metals analysis by ICP-MS, microbiological testing, and moisture analysis.",
+  "sustainability": "Manufactured in ISO 14001 certified facility with environmental management systems and sustainable sourcing practices for raw materials."
+}

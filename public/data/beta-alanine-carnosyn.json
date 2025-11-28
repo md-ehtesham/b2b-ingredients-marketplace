@@ -1,0 +1,106 @@
+{
+  "id": "beta-alanine-carnosyn",
+  "name": "Beta-Alanine (CarnoSyn)",
+  "brand": "CarnoSyn",
+  "type": "Branded Ingredient",
+  "categories": ["Sports Nutrition", "Amino Acids", "Performance Enhancement", "Endurance"],
+  "description": {
+    "short": "Patented beta-alanine ingredient clinically proven to increase muscle carnosine levels, enhancing athletic performance and delaying muscle fatigue.",
+    "full": "CarnoSyn beta-alanine is the only patented and clinically studied form of beta-alanine, manufactured by Natural Alternatives International (NAI). This non-essential amino acid is the rate-limiting precursor to carnosine, a dipeptide that buffers hydrogen ions in skeletal muscle, delaying the onset of muscle fatigue during high-intensity exercise. Supplementation with CarnoSyn increases intramuscular carnosine concentrations by up to 80%, improving performance in activities lasting 60-240 seconds, increasing training volume, and supporting faster recovery. Backed by over 55 clinical studies and 20+ years of research, CarnoSyn is the gold standard in beta-alanine supplementation. Available in both instant release and sustained release (SR CarnoSyn) formulations to minimize tingling sensations (paresthesia). NDI (New Dietary Ingredient) notified and self-affirmed GRAS status ensure regulatory compliance. Ideal for pre-workout formulas, intra-workout beverages, and performance-focused dietary supplements."
+  },
+  "specifications": {
+    "purity": "99.0% minimum",
+    "form": "White crystalline powder",
+    "color": "White to off-white",
+    "particle_size": "80% through 40 mesh",
+    "moisture": "Maximum 0.2%",
+    "ph_value": "6.0-8.0 (5% aqueous solution)",
+    "assay": "98.5-101.5% (anhydrous basis)",
+    "heavy_metals": {
+      "lead": "< 1.0 ppm",
+      "arsenic": "< 1.0 ppm",
+      "mercury": "< 0.1 ppm",
+      "cadmium": "< 1.0 ppm"
+    },
+    "microbiological": {
+      "total_plate_count": "< 1,000 CFU/g",
+      "yeast_mold": "< 100 CFU/g",
+      "e_coli": "Negative",
+      "salmonella": "Negative per 25g"
+    }
+  },
+  "cas_number": "107-95-9",
+  "einecs_number": "203-536-7",
+  "botanical_name": null,
+  "grade": ["Sports Nutrition Grade", "Dietary Supplement Grade", "Pharmaceutical Grade"],
+  "supplier": {
+    "name": "Natural Alternatives International (NAI)",
+    "company": "NAI Inc.",
+    "country": "USA",
+    "manufacturing_location": "San Marcos, California, USA",
+    "contact": {
+      "phone": "+1-760-736-7700",
+      "email": "carnosyn@nai-online.com",
+      "website": "https://www.carnosyn.com"
+    },
+    "certifications": ["cGMP", "NSF Certified for Sport", "Informed Choice", "Kosher", "Halal"]
+  },
+  "certifications": ["NDI Notified", "GRAS", "NSF Certified for Sport", "Informed Choice", "Kosher", "Halal", "Vegan", "Non-GMO", "cGMP"],
+  "regulatory_status": {
+    "fda": "NDI (New Dietary Ingredient) notified, self-affirmed GRAS",
+    "efsa": "Approved for use in food supplements",
+    "novel_food": "Not applicable in US",
+    "health_claims": "Supports athletic performance and muscle endurance (structure-function claims)"
+  },
+  "allergen_information": "Free from all major allergens. Does not contain milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, soybeans, or gluten.",
+  "gmo_status": "Non-GMO",
+  "applications": [
+    "Pre-workout supplements",
+    "Intra-workout formulations",
+    "Sports performance products",
+    "Endurance supplements",
+    "Bodybuilding and strength training",
+    "Professional athletic nutrition",
+    "Energy and performance drinks",
+    "Multi-ingredient exercise formulations"
+  ],
+  "solubility": "Freely soluble in water",
+  "storage_conditions": "Store in tightly closed containers in a cool, dry place. Temperature: 15-30°C. Protect from moisture.",
+  "shelf_life": "60 months when stored under recommended conditions",
+  "packaging_options": [
+    "25 kg fiber drums with PE liner",
+    "20 kg cartons with PE liner",
+    "Custom packaging available"
+  ],
+  "commercial_information": {
+    "minimum_order_quantity": "100 kg",
+    "price_range": "Contact for quotation",
+    "lead_time": "3-4 weeks",
+    "available_regions": ["Global"],
+    "payment_terms": "Net 30-60 days for qualified accounts"
+  },
+  "documents": {
+    "coa": "Certificate of Analysis per lot",
+    "sds": "Safety Data Sheet available",
+    "specs": "Product specifications",
+    "certifications": "NSF Certified for Sport, Informed Choice, Kosher, Halal certificates",
+    "regulatory": "NDI notification, GRAS documentation, clinical study summaries"
+  },
+  "technical_data": {
+    "recommended_dosage": "3.2-6.4 grams per day (loading and maintenance protocols)",
+    "bioavailability": "High oral bioavailability",
+    "stability": "Excellent stability in various formulation matrices",
+    "compatibility": "Compatible with most sports nutrition ingredients"
+  },
+  "images": [
+    "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=800",
+    "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800"
+  ],
+  "manufacturing_process": "Proprietary synthesis process ensuring pharmaceutical-grade purity",
+  "quality_control": "Every lot tested for identity, purity, potency, heavy metals, microbiological contaminants",
+  "sustainability": {
+    "eco_friendly": true,
+    "carbon_neutral": false,
+    "sustainable_sourcing": true
+  }
+}

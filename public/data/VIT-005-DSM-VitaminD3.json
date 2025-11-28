@@ -1,0 +1,113 @@
+{
+  "id": "VIT-005-DSM",
+  "name": "Vitamin D3 Cholecalciferol",
+  "brand": "Vitamin D3 by DSM-Firmenich",
+  "type": "Branded Ingredient",
+  "categories": ["Vitamins", "Cholecalciferol", "Vitamin D3", "Bone Health", "Immune Support", "Dietary Supplements"],
+  "description": {
+    "short": "Premium pharmaceutical-grade vitamin D3 (cholecalciferol) available in multiple potencies and proprietary delivery systems, with comprehensive regulatory documentation and clinical support.",
+    "full": "DSM-Firmenich Vitamin D3 (cholecalciferol) represents the highest quality pharmaceutical-grade vitamin D3 ingredient available for dietary supplements, fortified foods, beverages, and pharmaceutical formulations. As the only major Western manufacturer of vitamin D3, DSM offers multiple formulations including ultra-high potency beadlet systems (up to 40 million IU/gram), spray-dried formulations, and proprietary Actilease beadlet technology. The company's flagship vitamin D3 formulation delivers a minimum of 40,000,000 IU per gram (equivalent to 1,000,000 µg cholecalciferol/g), stabilized with d-alpha tocopherol (natural vitamin E) to prevent oxidation and degradation. This exceptional potency allows for highly concentrated formulations with minimal excipient loading. DSM offers multiple specialized delivery systems designed for specific applications: Actilease beadlets provide cold water dispersibility with superior bioavailability and stability; spray-dried formulations offer high-capacity mineral fortification suitable for infant formula and specialized medical foods; beadlet formulations provide easy handling and consistent quality. All vitamin D3 products are manufactured under strict GMP conditions in DSM's European facilities with full traceability and documentation. The ingredient is available in pharmaceutical-grade quality meeting USP, BP, and FCC standards with comprehensive Chemical Expertise Protocol (CEP) approval for European pharmaceutical registration. Each batch includes Certificate of Analysis with full microbiological and chemical analysis, stability data, and heavy metals testing. Vitamin D3 is certified Non-GMO, vegan-friendly, and free from major allergens. DSM provides pharmaceutical-level regulatory support including full USDMF documentation, FCC specifications, and pre-registration support for pharmaceutical applications. The product maintains exceptional stability and shelf life when stored properly, with comprehensive technical support available. Applications span prenatal vitamins, infant formula, dietary supplements, fortified beverages, cereals and functional foods, sports nutrition, and pharmaceutical formulations for bone health, immune support, and cardiovascular health."
+  },
+  "specifications": {
+    "potency": "40,000,000 IU per gram minimum (equivalent to 1,000,000 µg/g cholecalciferol)",
+    "form": "Beadlet suspension, spray-dried powder, or Actilease beadlet formulation",
+    "color": "Light yellow to tan",
+    "particle_size": "Typical 95% through 100 mesh (varies by formulation)",
+    "moisture": "Maximum 3.0% (Loss on Drying)",
+    "ph_value": "Not applicable for beadlet forms",
+    "assay": "40,000,000 IU/g minimum (by HPLC - USP monograph)",
+    "heavy_metals": {
+      "lead": "< 0.5 ppm",
+      "arsenic": "< 0.5 ppm",
+      "mercury": "< 0.1 ppm",
+      "cadmium": "< 0.5 ppm"
+    },
+    "microbiological": {
+      "total_plate_count": "< 10,000 CFU/g",
+      "yeast_mold": "< 100 CFU/g",
+      "e_coli": "Absent",
+      "salmonella": "Absent"
+    }
+  },
+  "cas_number": "67-97-0",
+  "einecs_number": "200-673-2",
+  "botanical_name": null,
+  "grade": ["USP Grade", "BP Grade", "FCC Grade", "Pharmaceutical Grade", "Food Grade", "Dietary Supplement Grade"],
+  "supplier": {
+    "name": "DSM-Firmenich",
+    "company": "DSM-Firmenich AG",
+    "country": "Netherlands (Global HQ) / Switzerland (Operations)",
+    "manufacturing_location": "European facilities (primary), global distribution",
+    "contact": {
+      "phone": "+1 888 373 5236",
+      "email": "info@dsm.com",
+      "website": "https://www.dsm-firmenich.com/human-nutrition"
+    },
+    "certifications": ["ISO 9001", "ISO 14001", "GMP", "FSSC 22000", "IFS Food", "ISO 22000"]
+  },
+  "certifications": ["USP Certified", "BP Certified", "FCC Certified", "Kosher Certified", "Halal Certified", "Non-GMO Verified", "GMP Certified", "Vegan Friendly", "CEP Available"],
+  "regulatory_status": {
+    "fda": "GRAS - Generally Recognized as Safe for food fortification and dietary supplements",
+    "efsa": "Approved as food additive E671 (cholecalciferol)",
+    "novel_food": "Not applicable - long history of safe use",
+    "health_claims": "Supports bone health, supports calcium absorption, supports immune function, supports muscle function"
+  },
+  "allergen_information": "Free from major allergens. Manufactured without milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, or soy. Vegan-friendly formulations available.",
+  "gmo_status": "Non-GMO Verified",
+  "applications": [
+    "Prenatal and maternal health vitamins",
+    "Infant formula fortification",
+    "Pediatric supplements",
+    "Multivitamin and multimineral formulations",
+    "Bone health and osteoporosis prevention supplements",
+    "Immune support formulations",
+    "Sports nutrition and performance products",
+    "Fortified milk and plant-based beverages",
+    "Fortified cereals and functional foods",
+    "Pharmaceutical vitamin D supplements",
+    "Clinical nutrition and medical foods",
+    "Veterinary supplements"
+  ],
+  "solubility": "Fat-soluble (lipophilic) - soluble in oils and fats, cold water dispersible beadlet forms available",
+  "storage_conditions": "Store in a cool place, protected from light, heat, and moisture. Keep container tightly sealed. Temperature range 15-25°C preferred. Protect from oxygen and humidity.",
+  "shelf_life": "36 months from date of manufacture when stored under recommended conditions in sealed containers",
+  "packaging_options": [
+    "25 kg cartons (beadlet suspension)",
+    "20 kg cartons",
+    "10 kg aluminum foil bags",
+    "5 kg containers",
+    "Smaller quantities (500g-1kg) available",
+    "Custom packaging and specialized delivery systems available"
+  ],
+  "commercial_information": {
+    "minimum_order_quantity": "500 kg (varies by formulation)",
+    "price_range": "Contact DSM for quotation",
+    "lead_time": "4-6 weeks",
+    "available_regions": ["Global - available worldwide"],
+    "payment_terms": "Net 30-60 days for qualified buyers"
+  },
+  "documents": {
+    "coa": "Comprehensive Certificate of Analysis with potency verification",
+    "sds": "Safety Data Sheet available",
+    "specs": "Detailed product specifications (USP/BP/FCC compliant)",
+    "certifications": "USP, BP, FCC, Kosher, Halal, Non-GMO certificates",
+    "regulatory": "Chemical Expertise Protocol (CEP), USDMF, FDA GRAS documentation, regulatory dossiers for major markets"
+  },
+  "technical_data": {
+    "recommended_dosage": "400-4,000 IU per day (varies by population and application)",
+    "molecular_formula": "C27H44O",
+    "molecular_weight": "384.64 g/mol",
+    "conversion": "1 gram = 40,000,000 IU; 1 IU = 0.025 µg (25 ng)",
+    "bioavailability": "Enhanced absorption when taken with dietary fat; active form 1,25-dihydroxyvitamin D3 produced in kidneys",
+    "stability": "Stable when protected from light, heat, and moisture; tocopherol inclusion protects against oxidation"
+  },
+  "images": [
+    "vitamin-d3-beadlets.jpg",
+    "dsm-logo.png",
+    "usp-certification.png",
+    "cholecalciferol-structure.png"
+  ],
+  "manufacturing_process": "Vitamin D3 (cholecalciferol) is synthesized from 7-dehydrocholesterol through controlled UV irradiation or chemical synthesis. DSM's proprietary beadlet technology encapsulates the vitamin D3 in a protective matrix with stabilizing excipients. Spray-dried and Actilease formulations use specialized encapsulation and drying technologies.",
+  "quality_control": "Every batch verified by HPLC analysis for potency, heavy metals testing by ICP-MS, microbiological testing, moisture analysis, and stability testing. Potency verification conducted at release and during shelf-life monitoring.",
+  "sustainability": "Manufactured in ISO 14001 certified facilities with environmental management systems. Sustainable sourcing of starting materials and energy-efficient manufacturing processes. Packaging designed for minimal environmental impact."
+}

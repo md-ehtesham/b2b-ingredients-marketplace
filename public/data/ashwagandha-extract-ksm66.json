@@ -1,0 +1,107 @@
+{
+  "id": "ashwagandha-extract-ksm66",
+  "name": "Ashwagandha Extract KSM-66",
+  "brand": "KSM-66",
+  "type": "Branded Botanical Extract",
+  "categories": ["Botanical Extracts", "Adaptogens", "Stress Management", "Cognitive Health"],
+  "description": {
+    "short": "Premium full-spectrum ashwagandha root extract with 5% withanolides, clinically proven to reduce stress, enhance cognitive function, and improve physical performance.",
+    "full": "KSM-66 Ashwagandha is the highest concentration full-spectrum root extract available on the market today, produced using a unique proprietary extraction process based on Green Chemistry principles without using alcohol or chemical solvents. This award-winning ingredient is standardized to contain a minimum of 5% withanolides with the original balance of the various actives found in the root. KSM-66 has been evaluated in 24 double-blind, randomized, placebo-controlled clinical trials, demonstrating efficacy for stress and anxiety reduction, cognitive enhancement, improved physical performance, increased testosterone in men, and enhanced sexual function. As a full-spectrum extract, KSM-66 retains the natural ratio of various withanolides (withanolide A, withaferin A, withanone) and other bioactive compounds present in the whole root, providing synergistic benefits. Manufactured in India from certified organic ashwagandha roots following stringent quality standards. GRAS-notified and extensively safety-tested."
+  },
+  "specifications": {
+    "purity": "5% withanolides minimum (HPLC/gravimetric)",
+    "form": "Light beige to brown powder",
+    "color": "Beige to light brown",
+    "particle_size": "95% through 80 mesh",
+    "moisture": "Maximum 5.0%",
+    "extract_ratio": "1:1 to 2:1 (root to extract)",
+    "heavy_metals": {
+      "lead": "< 1.0 ppm",
+      "arsenic": "< 1.0 ppm",
+      "mercury": "< 0.1 ppm",
+      "cadmium": "< 0.5 ppm"
+    },
+    "microbiological": {
+      "total_plate_count": "< 10,000 CFU/g",
+      "yeast_mold": "< 1,000 CFU/g",
+      "e_coli": "< 10 CFU/g",
+      "salmonella": "Negative per 25g"
+    }
+  },
+  "cas_number": "90147-43-6",
+  "einecs_number": "290-434-9",
+  "botanical_name": "Withania somnifera (L.) Dunal",
+  "grade": ["Dietary Supplement Grade", "Organic", "Food Grade"],
+  "supplier": {
+    "name": "Ixoreal Biomed Inc.",
+    "company": "Ixoreal Biomed",
+    "country": "India / USA",
+    "manufacturing_location": "India (extraction facility)",
+    "contact": {
+      "phone": "+91-22-XXXXXXXX",
+      "email": "info@ksm66ashwagandhaa.com",
+      "website": "https://www.ksm66ashwagandhaa.com"
+    },
+    "certifications": ["ISO 9001", "ISO 22000", "GMP", "HACCP", "Organic", "Kosher", "Halal"]
+  },
+  "certifications": ["USDA Organic", "EU Organic", "Kosher", "Halal", "Non-GMO", "Vegan", "Gluten-Free", "GRAS", "cGMP"],
+  "regulatory_status": {
+    "fda": "GRAS (GRN 000789)",
+    "efsa": "Approved for use in food supplements",
+    "novel_food": "Traditional use, not novel",
+    "health_claims": "Supports stress management, cognitive function, and physical performance"
+  },
+  "allergen_information": "Free from major allergens. Does not contain milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, or soybeans.",
+  "gmo_status": "Non-GMO",
+  "applications": [
+    "Stress and anxiety management supplements",
+    "Cognitive health and brain function products",
+    "Sports performance and recovery formulations",
+    "Sleep support supplements",
+    "Male vitality and testosterone support",
+    "Women's health products",
+    "Adaptogenic formulations",
+    "Functional foods and beverages"
+  ],
+  "solubility": "Partially soluble in water, better dispersion in warm water",
+  "storage_conditions": "Store in a cool, dry place below 25°C. Keep container tightly closed. Protect from moisture and direct sunlight.",
+  "shelf_life": "36 months when stored under recommended conditions",
+  "packaging_options": [
+    "25 kg fiber drums with PE liner",
+    "20 kg cartons with PE bags",
+    "5 kg aluminum foil bags",
+    "1 kg sample bags available"
+  ],
+  "commercial_information": {
+    "minimum_order_quantity": "25 kg",
+    "price_range": "$55-85 per kg depending on volume and certifications",
+    "lead_time": "4-6 weeks",
+    "available_regions": ["Global"],
+    "payment_terms": "Net 30 days for qualified accounts; LC accepted"
+  },
+  "documents": {
+    "coa": "Certificate of Analysis with withanolide content",
+    "sds": "Safety Data Sheet available",
+    "specs": "Product specifications",
+    "certifications": "Organic, Kosher, Halal, GRAS certificates",
+    "regulatory": "GRAS notification, clinical study summaries, safety data"
+  },
+  "technical_data": {
+    "recommended_dosage": "300-600 mg per day",
+    "bioavailability": "Full-spectrum enhances bioavailability and efficacy",
+    "stability": "Stable under normal storage conditions",
+    "compatibility": "Compatible with most supplement formulations"
+  },
+  "images": [
+    "https://images.unsplash.com/photo-1629887772257-4ba25cc63586?w=800",
+    "https://images.unsplash.com/photo-1564760055775-d63b17a55c44?w=800"
+  ],
+  "manufacturing_process": "Proprietary Green Chemistry extraction from certified organic ashwagandha roots",
+  "quality_control": "HPLC/gravimetric withanolide analysis, heavy metals, pesticides, microbiology testing",
+  "sustainability": {
+    "eco_friendly": true,
+    "carbon_neutral": false,
+    "sustainable_sourcing": true,
+    "organic_certified": true
+  }
+}

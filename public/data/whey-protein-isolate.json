@@ -1,0 +1,110 @@
+{
+  "id": "whey-protein-isolate",
+  "name": "Whey Protein Isolate 90%",
+  "brand": null,
+  "type": "Protein Ingredient",
+  "categories": ["Proteins", "Sports Nutrition", "Dairy Ingredients", "Muscle Building"],
+  "description": {
+    "short": "Premium whey protein isolate with 90% protein content, low lactose, and excellent amino acid profile for sports nutrition and functional foods.",
+    "full": "Whey Protein Isolate (WPI) is the purest form of whey protein, processed to remove most fat, lactose, and non-protein components, resulting in a product with 90%+ protein content on a dry basis. Derived from fresh cow's milk through advanced ultrafiltration and ion-exchange processes, WPI provides an exceptionally clean protein source with minimal carbohydrates and fats. It offers a complete amino acid profile rich in essential amino acids (EAAs) and branched-chain amino acids (BCAAs), particularly leucine, which plays a crucial role in muscle protein synthesis. Whey protein isolate is rapidly absorbed, making it ideal for post-workout recovery, muscle building, and protein fortification applications. With less than 1% lactose, it's suitable for most lactose-sensitive individuals. The neutral flavor and excellent solubility make it versatile for various applications including protein shakes, bars, functional foods, and beverages. Manufactured in state-of-the-art dairy facilities adhering to strict quality standards."
+  },
+  "specifications": {
+    "purity": "90% minimum protein (dry basis)",
+    "form": "Fine spray-dried powder",
+    "color": "Cream to light beige",
+    "particle_size": "90% through 40 mesh",
+    "moisture": "Maximum 5.0%",
+    "protein_content": "90-92% (dry basis)",
+    "fat_content": "Maximum 1.0%",
+    "lactose": "Maximum 1.0%",
+    "ash": "Maximum 3.5%",
+    "heavy_metals": {
+      "lead": "< 0.5 ppm",
+      "arsenic": "< 0.5 ppm",
+      "mercury": "< 0.1 ppm",
+      "cadmium": "< 0.3 ppm"
+    },
+    "microbiological": {
+      "total_plate_count": "< 10,000 CFU/g",
+      "yeast_mold": "< 100 CFU/g",
+      "e_coli": "< 10 CFU/g",
+      "salmonella": "Negative per 25g",
+      "s_aureus": "Negative per 10g"
+    }
+  },
+  "cas_number": "92129-90-3",
+  "einecs_number": "296-033-2",
+  "botanical_name": null,
+  "grade": ["Food Grade", "Sports Nutrition Grade"],
+  "supplier": {
+    "name": "Dairy Protein Manufacturers",
+    "company": "Various certified dairy processors",
+    "country": "USA / EU / New Zealand",
+    "manufacturing_location": "GMP dairy facilities",
+    "contact": {
+      "phone": "+1-800-WHEY-PRO",
+      "email": "sales@wheyprotein.com",
+      "website": "https://www.wheyproteinisolate.com"
+    },
+    "certifications": ["GMP", "HACCP", "ISO 22000", "Kosher", "Halal", "Informed Sport"]
+  },
+  "certifications": ["Kosher", "Halal", "Gluten-Free", "Non-GMO", "GMP", "Informed Sport", "HACCP"],
+  "regulatory_status": {
+    "fda": "GRAS",
+    "efsa": "Approved food ingredient",
+    "novel_food": "Not applicable",
+    "health_claims": "High protein content supports muscle growth and maintenance"
+  },
+  "allergen_information": "Contains milk. May contain traces of soy lecithin. Free from eggs, fish, shellfish, tree nuts, peanuts, and wheat.",
+  "gmo_status": "Non-GMO",
+  "applications": [
+    "Sports nutrition protein powders",
+    "Ready-to-drink protein beverages",
+    "Protein bars and snacks",
+    "Meal replacement products",
+    "Clinical nutrition",
+    "Infant formula fortification",
+    "Baked goods protein enrichment",
+    "Functional food applications"
+  ],
+  "solubility": "Excellent solubility in water and aqueous solutions",
+  "storage_conditions": "Store in a cool, dry place at temperatures below 25°C. Keep container tightly closed. Protect from moisture and odors.",
+  "shelf_life": "24 months from manufacture date when stored properly",
+  "packaging_options": [
+    "25 kg paper bags with PE liner",
+    "20 kg cartons with PE liner",
+    "15 kg drums",
+    "Bulk tanker delivery available"
+  ],
+  "commercial_information": {
+    "minimum_order_quantity": "500 kg",
+    "price_range": "$12-18 per kg depending on volume",
+    "lead_time": "2-4 weeks",
+    "available_regions": ["North America", "Europe", "Asia-Pacific", "Global"],
+    "payment_terms": "Net 30-60 days for qualified accounts"
+  },
+  "documents": {
+    "coa": "Certificate of Analysis per lot",
+    "sds": "Safety Data Sheet available",
+    "specs": "Product specification sheet",
+    "certifications": "Kosher, Halal, Informed Sport certificates",
+    "regulatory": "GRAS documentation, allergen statements"
+  },
+  "technical_data": {
+    "recommended_dosage": "20-30 grams per serving",
+    "bioavailability": "Rapid absorption, high bioavailability",
+    "stability": "Stable under normal storage conditions",
+    "compatibility": "Compatible with most food and beverage applications"
+  },
+  "images": [
+    "https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=800",
+    "https://images.unsplash.com/photo-1579722820308-d74e571900a9?w=800"
+  ],
+  "manufacturing_process": "Ultrafiltration or ion-exchange processing of fresh whey, followed by spray-drying",
+  "quality_control": "Protein content verified by Kjeldahl method, microbiological and heavy metal testing",
+  "sustainability": {
+    "eco_friendly": true,
+    "carbon_neutral": false,
+    "sustainable_sourcing": true
+  }
+}

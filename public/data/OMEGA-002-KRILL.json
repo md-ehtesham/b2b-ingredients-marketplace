@@ -1,0 +1,132 @@
+{
+  "id": "OMEGA-002-KRILL",
+  "name": "Krill Oil (Superba from Aker BioMarine)",
+  "brand": "Superba",
+  "type": "Branded Ingredient",
+  "categories": ["Krill Oil", "Omega-3 Fatty Acids", "Phospholipid Omega-3", "Marine Oils", "Dietary Supplements", "Astaxanthin Source"],
+  "description": {
+    "short": "Premium Antarctic krill oil concentrate with naturally bound phospholipid omega-3s (EPA/DHA), enhanced astaxanthin content, and bioavailable choline. Superba delivers superior absorption compared to triglyceride fish oil.",
+    "full": "Superba Krill Oil from Aker BioMarine represents an advanced omega-3 ingredient derived from Antarctic krill (Euphausia superba), one of Earth's most abundant and sustainably harvested crustaceans. Unlike traditional fish oil supplements where omega-3 fatty acids exist as triglycerides, Superba's unique advantage lies in its naturally occurring phospholipid-bound omega-3 structure, where EPA and DHA are integrated into phospholipid molecules. This structural difference translates into superior bioavailability—research demonstrates that phospholipid-bound omega-3s achieve higher tissue absorption and integration into cell membranes compared to conventional triglyceride forms. Krill oil is harvested using sustainable, low-temperature extraction methods from pristine Antarctic waters, yielding a nutrient-rich concentrate containing omega-3 phospholipids, choline, and astaxanthin—a powerful carotenoid antioxidant responsible for krill's characteristic red-orange color. The proprietary Flexitech technology employed by Aker BioMarine utilizes low-temperature, efficient fractionation methods to concentrate beneficial components while preserving nutritional integrity and sensory quality. Each 1000 mg serving of standard Superba delivers 240 mg total omega-3, including 140 mg EPA and 65 mg DHA, along with 430 mg marine phospholipids and 100 micrograms astaxanthin. The enhanced Superba Boost variant provides 20-30% higher concentrations of omega-3s, EPA, DHA, phospholipids, and choline through advanced concentration techniques. The product is manufactured in certified facilities under strict GMP conditions and has received EU-approved health claims substantiating its benefits for cardiovascular health. Applications span cardiovascular health supplements, cognitive health formulations, joint health and mobility products, women's health supplements, and professional sports nutrition formulations. The combination of EPA/DHA with astaxanthin and phospholipid delivery creates a synergistic ingredient delivering comprehensive antioxidant, anti-inflammatory, and cardioprotective benefits."
+  },
+  "specifications": {
+    "total_omega_3": "240 mg per 1000 mg serving (standard); 300+ mg in Superba Boost",
+    "epa_content": "140 mg per 1000 mg serving (standard); 170+ mg in Superba Boost",
+    "dha_content": "65 mg per 1000 mg serving (standard); 80+ mg in Superba Boost",
+    "marine_phospholipids": "430 mg per serving (standard); 500+ mg in Superba Boost",
+    "astaxanthin": "100 micrograms per serving (0.1 mg)",
+    "choline": "50-100 mg per serving",
+    "form": "Soft gel capsules",
+    "color": "Red-orange liquid",
+    "appearance": "Clear red-orange oil",
+    "molecular_form": "Phospholipid-bound (naturally occurring)",
+    "source": "Euphausia superba (Antarctic Krill)",
+    "extraction_temperature": "Below 4 degrees Celsius (cold extraction)",
+    "moisture": "≤ 3.0%",
+    "heavy_metals": {
+      "mercury": "< 0.1 ppm",
+      "lead": "< 0.5 ppm",
+      "arsenic": "< 0.5 ppm",
+      "cadmium": "< 0.5 ppm"
+    },
+    "microbiological": {
+      "total_plate_count": "< 1,000 CFU/g",
+      "yeast_mold": "< 100 CFU/g",
+      "e_coli": "Absent in 10g",
+      "salmonella": "Absent in 25g"
+    },
+    "oxidation_stability": "Excellent - protected by natural astaxanthin content"
+  },
+  "cas_number": null,
+  "einecs_number": null,
+  "botanical_name": "Euphausia superba",
+  "grade": ["Food Grade", "Dietary Supplement Grade", "Premium Ingredient Grade"],
+  "supplier": {
+    "name": "Aker BioMarine Antarctic AS",
+    "company": "Aker BioMarine ASA",
+    "country": "Norway",
+    "manufacturing_location": "Tromsø, Norway",
+    "contact": {
+      "phone": "+47 2150 4050",
+      "email": "info@akerbiomarine.com",
+      "website": "https://www.akerbiomarine.com/our-products"
+    },
+    "certifications": ["GMP", "ISO 9001", "ISO 14001", "FSSC 22000", "Kosher", "Halal", "MSC Certification"]
+  },
+  "certifications": ["GMP Certified", "ISO 9001:2015", "ISO 14001:2015", "FSSC 22000", "Kosher", "Halal", "Non-GMO", "MSC (Marine Stewardship Council)", "EU Novel Food Approved", "GRAS", "Vegan (no animal derived ingredients apart from krill)"],
+  "regulatory_status": {
+    "fda": "GRAS - Generally Recognized as Safe for omega-3 ingredients",
+    "efsa": "Novel Food approved; EU health claims approved for cardiovascular support",
+    "novel_food": "Approved as Novel Food in EU Regulation 258/97",
+    "health_claims": "Supports cardiovascular health (EU approved), supports cognitive function, supports joint health"
+  },
+  "allergen_information": "Contains crustacean (krill/Antarctic shrimp). May contain traces of fish. Not suitable for shellfish/crustacean allergic individuals. Free from milk, eggs, fish, tree nuts, peanuts, wheat, and soy.",
+  "gmo_status": "Non-GMO (wild-harvested naturally occurring organism)",
+  "applications": [
+    "Cardiovascular health supplements",
+    "Krill oil omega-3 dietary supplements",
+    "Cognitive and brain health formulations",
+    "Joint health and mobility supplements",
+    "Women's health and hormonal balance products",
+    "Sports nutrition and athletic performance",
+    "Professional sports nutrition formulations",
+    "Antioxidant and anti-inflammatory supplements",
+    "Phospholipid omega-3 formulations",
+    "Functional foods and beverages",
+    "Pharmaceutical preparations"
+  ],
+  "solubility": "Oil-soluble; dispersible in lipophilic solvents and fats. Not water-soluble.",
+  "storage_conditions": "Store in cool, dark conditions at 15-25°C. Protect from light, heat, and oxygen. Store in opaque or amber containers. Nitrogen-flushed packaging extends shelf life. Refrigeration after opening preserves quality.",
+  "shelf_life": "24-36 months from manufacture when stored properly in light-protected packaging",
+  "packaging_options": [
+    "Soft gel capsules (500-1000 mg per capsule)",
+    "50 mL liquid concentrate bottles",
+    "100 mL liquid bottles",
+    "Bulk quantities in food-grade containers",
+    "Custom formulation packaging",
+    "Nitrogen-flushed aluminum bags"
+  ],
+  "commercial_information": {
+    "minimum_order_quantity": "Contact supplier for bulk; typically 1000+ units for capsules",
+    "price_range": "Premium ingredient pricing - contact Aker BioMarine for quotation",
+    "lead_time": "4-6 weeks",
+    "available_regions": ["North America", "Europe", "Asia Pacific", "Global distribution"],
+    "payment_terms": "Net 30-60 days for qualified buyers"
+  },
+  "documents": {
+    "coa": "Certificate of Analysis with EPA/DHA/astaxanthin verification",
+    "sds": "Safety Data Sheet",
+    "specs": "Detailed product specification sheet",
+    "certifications": "GMP, ISO, Kosher, Halal, MSC, EU Novel Food certificates",
+    "regulatory": "EU Novel Food approval documentation, GRAS affirmation",
+    "clinical_studies": "Bioavailability and efficacy clinical research"
+  },
+  "technical_data": {
+    "recommended_dosage": "1000-2000 mg per day (2-4 capsules)",
+    "bioavailability": "Superior bioavailability vs fish oil - phospholipid-bound omega-3s achieve 50-80% higher tissue absorption",
+    "stability": "Excellent - natural astaxanthin provides built-in antioxidant protection",
+    "compatibility": "Compatible with other supplement ingredients; synergistic with antioxidants",
+    "phospholipid_advantage": "Phospholipid delivery enables superior cell membrane integration and absorption compared to triglyceride forms",
+    "astaxanthin_benefits": "Powerful antioxidant supporting cellular protection alongside omega-3 benefits"
+  },
+  "images": [
+    "krill_oil_capsules.jpg",
+    "red_orange_liquid.jpg",
+    "superba_logo.png",
+    "antarctic_krill_organism.jpg",
+    "phospholipid_structure_diagram.png",
+    "msc_certification_badge.png"
+  ],
+  "manufacturing_process": "Antarctic krill are harvested using sustainable methods from pristine waters. Cold extraction at sub-zero temperatures preserves nutritional integrity and prevents oxidation. The proprietary Flexitech technology uses low-temperature fractionation to concentrate beneficial components including EPA, DHA, phospholipids, and astaxanthin while removing undesirable components. The concentrate is standardized and encapsulated in soft gels under GMP conditions.",
+  "quality_control": "Every batch analyzed for EPA, DHA, and astaxanthin content by HPLC. Heavy metals tested by ICP-MS. Microbiological testing conducted. Oxidation stability assessed. Phospholipid content verified. Identity confirmation through analytical testing.",
+  "sustainability": "Certified sustainable fishing practices through MSC (Marine Stewardship Council) certification. Antarctic krill is one of Earth's most abundant species with minimal environmental impact. Aker BioMarine employs responsible harvesting methods and supports marine conservation initiatives.",
+  "key_benefits": [
+    "Phospholipid-bound omega-3s for superior bioavailability",
+    "Enhanced absorption compared to fish oil triglycerides",
+    "Naturally rich in astaxanthin antioxidant",
+    "Contains bioavailable choline for cognitive support",
+    "Sustainable, MSC-certified sourcing",
+    "Supports cardiovascular and cognitive health",
+    "EU-approved health claims"
+  ],
+  "competitive_advantages": "Unique phospholipid structure delivers superior bioavailability and tissue absorption versus conventional fish oil. Natural astaxanthin content provides built-in antioxidant protection. Sustainable sourcing with minimal environmental impact. EU Novel Food approval and health claims substantiation."
+}

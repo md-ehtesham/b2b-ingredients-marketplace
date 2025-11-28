@@ -1,0 +1,128 @@
+{
+  "id": "SPEC-002-GLA",
+  "name": "Provon Whey Protein Isolate 90",
+  "brand": "Glanbia Nutritionals",
+  "type": "Specialty Protein",
+  "categories": ["Specialty Proteins", "Whey Protein Isolate", "Sports Nutrition", "Dairy Proteins", "Muscle Building"],
+  "description": {
+    "short": "Premium microfiltered whey protein isolate with 90% protein content, featuring all 9 essential amino acids and minimal lactose/fat for high-performance sports nutrition and functional food applications.",
+    "full": "Provon Whey Protein Isolate is Glanbia Nutritionals' industry-leading specialty protein ingredient, representing the first microfiltered whey protein isolate introduced to the commercial market. This exceptional ingredient is derived from sweet dairy whey using proprietary membrane-based extraction technology that selectively isolates high-quality whey proteins in their most bioactive, undenatured form. The exclusive microfilration process removes fat, lactose, and other whey components while preserving the native protein structure, amino acid profile, and functional properties critical for sports nutrition and muscle-building applications. Provon delivers 90% or higher protein content with minimal carbohydrate and fat content, making it ideal for lean muscle development, weight management, and performance-focused formulations. The ingredient contains the complete spectrum of the 9 essential amino acids in optimal ratios, with exceptionally high levels of branched-chain amino acids (BCAAs) - leucine, isoleucine, and valine - which are crucial for muscle protein synthesis and recovery following intense exercise. Provon is characterized by its neutral, bland flavor, excellent solubility across a wide pH range, superior dispersibility, minimal off-tastes, and exceptional emulsifying capability that enables clean, smooth beverage formulations without grit or texture issues. The ingredient maintains exceptional functional properties including foam stability, gelation, emulsification, and water-binding capacity, making it suitable for diverse food and beverage applications beyond basic protein supplementation. Provon is manufactured under strict GMP and quality control protocols in FDA-registered facilities in the United States, with rigorous testing for purity, amino acid profile, heavy metals, microbiological safety, and allergen absence. The product meets USP and Food Chemicals Codex standards, offering formulators confidence in consistency, safety, and regulatory compliance. Applications span sports nutrition supplements (powders, ready-to-drink shakes, bars), functional beverages, meal replacement products, infant formula fortification, and specialized nutrition for clinical populations requiring high-quality protein."
+  },
+  "specifications": {
+    "purity": "90-92% protein (on dry basis)",
+    "form": "Fine powder",
+    "color": "Cream to pale yellow-white",
+    "particle_size": "95% pass 60 mesh",
+    "moisture": "Maximum 5.0% (Loss on Drying)",
+    "ph_value": "6.0-7.5 (1% solution)",
+    "assay": "Protein content 90-92% (dry weight)",
+    "lactose_content": "< 1.0% (low lactose)",
+    "fat_content": "< 1.5% (low fat)",
+    "ash_content": "4-6%",
+    "heavy_metals": {
+      "lead": "< 2 ppm",
+      "arsenic": "< 1 ppm",
+      "mercury": "< 0.1 ppm",
+      "cadmium": "< 1 ppm"
+    },
+    "microbiological": {
+      "total_plate_count": "< 10,000 CFU/g",
+      "yeast_mold": "< 100 CFU/g",
+      "e_coli": "< 10 CFU/g",
+      "salmonella": "Negative in 25g",
+      "staphylococcus_aureus": "< 100 CFU/g"
+    }
+  },
+  "cas_number": null,
+  "einecs_number": null,
+  "botanical_name": null,
+  "grade": ["Food Grade", "Pharmaceutical Grade", "USP Grade", "Sports Nutrition Grade"],
+  "supplier": {
+    "name": "Glanbia Nutritionals",
+    "company": "Glanbia plc",
+    "country": "United States",
+    "manufacturing_location": "Glanbia Nutritionals facilities in Idaho, Iowa, and Wisconsin, USA",
+    "contact": {
+      "phone": "+1 570-961-3100",
+      "email": "customer.service@glanbianutritionals.com",
+      "website": "https://www.glanbianutritionals.com"
+    },
+    "certifications": ["FDA Registered", "ISO 9001", "ISO 22000", "FSSC 22000", "GMP", "Kosher", "Halal"]
+  },
+  "certifications": ["Kosher", "Halal", "Non-GMO", "GMP Certified", "FDA GRAS", "USP Verified", "ISO 9001", "ISO 22000", "Gluten-Free"],
+  "regulatory_status": {
+    "fda": "GRAS - FDA approved for food and dietary supplement use",
+    "efsa": "Approved as dairy protein ingredient",
+    "novel_food": "Not applicable - established ingredient",
+    "health_claims": "Supports muscle growth and maintenance, promotes strength development, aids muscle recovery post-exercise"
+  },
+  "allergen_information": "Contains milk-derived protein. Contains dairy. Low lactose but may not be suitable for severe lactose intolerance. Free from soy, gluten, fish, shellfish, tree nuts, and peanuts. Produced in facilities that handle other allergens.",
+  "gmo_status": "Non-GMO",
+  "applications": [
+    "Sports nutrition supplement powders (post-workout)",
+    "Ready-to-drink protein beverages and shakes",
+    "Muscle-building supplement formulations",
+    "Weight management and lean body mass support products",
+    "Protein-enriched functional beverages",
+    "Meal replacement products and nutritional bars",
+    "Clinical nutrition and medical foods",
+    "Infant formula fortification",
+    "Functional food fortification (cereals, yogurt, drinks)",
+    "Athletic performance supplements",
+    "Recovery nutrition products",
+    "Endurance and strength training supplements"
+  ],
+  "solubility": "Highly soluble in water across wide pH range (3.0-7.0), excellent dispersibility with hand stirring, minimal grit or texture issues, can be mixed in milk, juice, or water",
+  "storage_conditions": "Store in a cool, dry place below 25°C. Keep container tightly sealed. Protect from moisture and humidity. Store away from strong odors.",
+  "shelf_life": "24-36 months from date of manufacture when stored in sealed, original packaging under recommended conditions",
+  "packaging_options": [
+    "25 kg fiber drums with PE liner",
+    "20 kg cartons with PE inner bags",
+    "10 kg bags",
+    "5 kg cartons",
+    "2.27 kg (5 lb) retail pouches",
+    "Custom bulk packaging available"
+  ],
+  "commercial_information": {
+    "minimum_order_quantity": "100 kg",
+    "price_range": "Contact for quotation (varies by volume and specifications)",
+    "lead_time": "2-3 weeks for standard orders",
+    "available_regions": ["North America", "Europe", "Asia Pacific", "Global"],
+    "payment_terms": "Net 30-60 days for approved accounts"
+  },
+  "documents": {
+    "coa": "Certificate of Analysis per batch with complete amino acid profile",
+    "sds": "Safety Data Sheet (MSDS) available",
+    "specs": "Product specification sheet and technical data",
+    "certifications": "Kosher, Halal, GMP, ISO certificates",
+    "regulatory": "FDA GRAS documentation, regulatory dossier",
+    "clinical_studies": "Published studies on performance and muscle building available"
+  },
+  "technical_data": {
+    "recommended_dosage": "20-50 grams per serving depending on application",
+    "bioavailability": "High bioavailability with rapid absorption (post-workout peak within 30-60 minutes)",
+    "stability": "Stable under recommended storage; hygroscopic - sensitive to moisture",
+    "compatibility": "Compatible with vitamins, minerals, carbohydrates, and functional ingredients in supplements and beverages"
+  },
+  "images": [
+    "provon_wpi_powder.jpg",
+    "amino_acid_profile.png",
+    "solubility_demonstration.jpg",
+    "gmp_certification.pdf"
+  ],
+  "manufacturing_process": "Sweet dairy whey is selectively processed using proprietary membrane microfiltration technology to separate protein molecules from lactose, fat, and other whey components. The isolate undergoes multiple filtration stages for purification and concentration, followed by spray-drying at controlled temperatures, and milling to achieve consistent fine powder with optimal functional properties.",
+  "quality_control": "Each batch is tested for protein content and amino acid profile via HPLC, heavy metals analysis via ICP-MS, microbiological testing (aerobic count, pathogens), moisture content, ash content, pH, and shelf-life stability verification.",
+  "sustainability": "Manufactured in facilities with ISO 14001 environmental management systems and energy efficiency programs. Whey sourcing from certified dairy suppliers with sustainable farming practices.",
+  "amino_acid_profile": {
+    "leucine": "10-12%",
+    "isoleucine": "5-6%",
+    "valine": "5-6%",
+    "methionine": "2.0-2.5%",
+    "phenylalanine": "3.0-3.5%",
+    "threonine": "4.0-4.5%",
+    "tryptophan": "1.2-1.5%",
+    "lysine": "7.5-8.5%",
+    "histidine": "1.5-2.0%"
+  },
+  "bcaa_content": "Over 4,500 mg per scoop (typically 25g serving)"
+}

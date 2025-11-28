@@ -1,0 +1,107 @@
+{
+  "id": "stevia-extract-rebaudioside-a",
+  "name": "Stevia Extract Reb-A 97%",
+  "brand": null,
+  "type": "Natural Sweetener",
+  "categories": ["Sweeteners", "Natural Ingredients", "Sugar Alternatives", "Zero Calorie"],
+  "description": {
+    "short": "High-purity stevia leaf extract standardized to 97% Rebaudioside A, offering clean, zero-calorie sweetness 200-300 times sweeter than sugar.",
+    "full": "Stevia Extract Reb-A 97% is a premium natural sweetener derived from the leaves of Stevia rebaudiana Bertoni, purified and standardized to contain 97% Rebaudioside A (Reb-A), the sweetest and least bitter steviol glycoside. This white crystalline powder provides intense sweetness approximately 250-300 times that of sucrose with zero calories, making it ideal for sugar reduction, weight management, and diabetic-friendly formulations. Unlike earlier stevia extracts, high-purity Reb-A offers superior taste with minimal bitter or metallic aftertaste. The extract is produced through water extraction from stevia leaves, followed by purification using ion-exchange resins and crystallization to achieve pharmaceutical-grade purity. Stevia is approved globally as a safe, natural, plant-based sweetener with GRAS status in the US and approval in the EU, Japan, and over 60 countries. Applications include beverages, baked goods, dairy products, confectionery, table-top sweeteners, and dietary supplements."
+  },
+  "specifications": {
+    "purity": "97% Rebaudioside A minimum (HPLC)",
+    "form": "White to off-white crystalline powder",
+    "color": "White",
+    "particle_size": "90% through 80 mesh",
+    "moisture": "Maximum 6.0%",
+    "total_steviol_glycosides": "> 98%",
+    "sweetness_intensity": "250-300 times sweeter than sucrose",
+    "heavy_metals": {
+      "lead": "< 1.0 ppm",
+      "arsenic": "< 1.0 ppm",
+      "mercury": "< 0.1 ppm",
+      "cadmium": "< 1.0 ppm"
+    },
+    "microbiological": {
+      "total_plate_count": "< 1,000 CFU/g",
+      "yeast_mold": "< 100 CFU/g",
+      "e_coli": "Negative",
+      "salmonella": "Negative per 25g"
+    }
+  },
+  "cas_number": "58543-16-1",
+  "einecs_number": "not listed",
+  "botanical_name": "Stevia rebaudiana Bertoni",
+  "grade": ["Food Grade", "USP Grade", "Pharmaceutical Grade"],
+  "supplier": {
+    "name": "Stevia Extract Suppliers",
+    "company": "Global stevia manufacturers",
+    "country": "China / Paraguay",
+    "manufacturing_location": "GMP facilities in China",
+    "contact": {
+      "phone": "+86-XXX-XXXXXXXX",
+      "email": "sales@steviaextract.com",
+      "website": "https://www.reb-a-stevia.com"
+    },
+    "certifications": ["ISO 9001", "ISO 22000", "GMP", "HACCP", "Kosher", "Halal", "Organic"]
+  },
+  "certifications": ["Kosher", "Halal", "Organic", "Non-GMO Project Verified", "Vegan", "Gluten-Free", "GMP", "HACCP"],
+  "regulatory_status": {
+    "fda": "GRAS (GRN 000252)",
+    "efsa": "E 960 authorized sweetener",
+    "novel_food": "Authorized under EU regulation",
+    "health_claims": "Zero calorie sweetener, does not affect blood glucose"
+  },
+  "allergen_information": "Free from all major allergens. Does not contain milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, soybeans, or gluten.",
+  "gmo_status": "Non-GMO Project Verified",
+  "applications": [
+    "Zero-calorie beverages",
+    "Table-top sweeteners",
+    "Baked goods and confectionery",
+    "Dairy products and yogurt",
+    "Protein powders and supplements",
+    "Sugar-free gum and mints",
+    "Diabetic-friendly products",
+    "Functional foods"
+  ],
+  "solubility": "Soluble in water, ethanol; slightly soluble in methanol",
+  "storage_conditions": "Store in tightly closed containers in a cool, dry place. Temperature: 15-25°C. Protect from moisture and light.",
+  "shelf_life": "36 months when stored under recommended conditions",
+  "packaging_options": [
+    "25 kg fiber drums with PE liner",
+    "20 kg cartons with PE bags",
+    "10 kg aluminum foil bags",
+    "1 kg sample bags available"
+  ],
+  "commercial_information": {
+    "minimum_order_quantity": "25 kg",
+    "price_range": "$65-95 per kg depending on purity and volume",
+    "lead_time": "2-3 weeks",
+    "available_regions": ["Global"],
+    "payment_terms": "30% deposit, balance before shipment; LC accepted"
+  },
+  "documents": {
+    "coa": "Certificate of Analysis with HPLC profile",
+    "sds": "Safety Data Sheet available",
+    "specs": "Product specifications",
+    "certifications": "Kosher, Halal, Organic, Non-GMO certificates",
+    "regulatory": "GRAS notification, EU authorization documentation"
+  },
+  "technical_data": {
+    "recommended_dosage": "Varies by application (typically 50-200 mg per serving)",
+    "bioavailability": "Not metabolized for calories",
+    "stability": "Heat stable up to 200°C, pH stable 2-10",
+    "compatibility": "Compatible with most food and beverage applications"
+  },
+  "images": [
+    "https://images.unsplash.com/photo-1600457938712-29e862567e5f?w=800",
+    "https://images.unsplash.com/photo-1587049016823-69f84e8d99a8?w=800"
+  ],
+  "manufacturing_process": "Water extraction from stevia leaves, ion-exchange purification, crystallization",
+  "quality_control": "HPLC analysis for steviol glycosides, heavy metal testing, microbiological screening",
+  "sustainability": {
+    "eco_friendly": true,
+    "carbon_neutral": false,
+    "sustainable_sourcing": true
+  }
+}

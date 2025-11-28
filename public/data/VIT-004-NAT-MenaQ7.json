@@ -1,0 +1,110 @@
+{
+  "id": "VIT-004-NAT",
+  "name": "MenaQ7 Vitamin K2",
+  "brand": "MenaQ7 by NattoPharma",
+  "type": "Branded Ingredient",
+  "categories": ["Vitamins", "Vitamin K2", "Menaquinone-7", "Bone Health", "Cardiovascular Health", "Dietary Supplements"],
+  "description": {
+    "short": "Premium natural vitamin K2 (MK-7) produced through bacterial fermentation, offering the most bioavailable form of K2 with superior bioactivity and extended serum half-life.",
+    "full": "MenaQ7 is NattoPharma's flagship vitamin K2 ingredient, representing the most bioavailable, longest-lasting, and most bioactive form of vitamin K available for commercial use. Produced exclusively through natural fermentation of Bacillus licheniformis bacteria, MenaQ7 delivers vitamin K2 as menaquinone-7 (MK-7), the long-chain natural form with superior bioactivity compared to shorter-chain menaquinones. The product is available in both crystalline and oil formulations (P-1000 powder at 1000µg K2/g and M-1500 oil at 1500µg K2/g), offering formulators flexibility in application. NattoPharma's proprietary fermentation process produces 99.8% all-trans menaquinone-7, with the crystalline form containing more than 95% natural menaquinone-7 in the active trans configuration. The extended serum half-life of approximately 3 days (compared to 12 hours for synthetic K1) allows for once-daily dosing and superior tissue accumulation in bone and arterial tissue. MenaQ7 is manufactured exclusively at NattoPharma's European fermentation facility in Norway, the only European plant manufacturing vitamin K2 through natural fermentation, operating under HACCP certification and strict quality control. The manufacturing process does not use soy, making it suitable for soy-free formulations. Unlike synthetic vitamin K2, MenaQ7 is derived from natural fermentation, offering superior bioavailability and regulatory acceptance in multiple markets. The ingredient has been the subject of numerous clinical trials demonstrating its safety and efficacy in supporting bone health, maintaining healthy bone mineral density, and supporting cardiovascular health. MenaQ7 is certified vegan and vegetarian, free from gluten, dairy, soy, and other known allergens. The product is available with a Drug Master File (DMF) for pharmaceutical applications and is approved for use in supplements, fortified foods, and functional beverages across North America, Europe, and global markets."
+  },
+  "specifications": {
+    "vitamin_k2_content_mk7": "99.8% all-trans menaquinone-7 (in crystalline form)",
+    "form": "Crystalline powder (P-1000) or Oil (M-1500) formulations",
+    "color": "White to off-white (powder), pale yellow (oil)",
+    "particle_size": "90% through 200 mesh (powder form)",
+    "moisture": "Maximum 2.0% (Loss on Drying)",
+    "potency": "Minimum 95% menaquinone-7 content",
+    "assay": "High-performance liquid chromatography (HPLC) - minimum 95% all-trans MK-7",
+    "heavy_metals": {
+      "lead": "< 1 ppm",
+      "arsenic": "< 0.5 ppm",
+      "mercury": "< 0.1 ppm",
+      "cadmium": "< 0.5 ppm"
+    },
+    "microbiological": {
+      "total_plate_count": "< 1,000 CFU/g",
+      "yeast_mold": "< 100 CFU/g",
+      "e_coli": "Negative",
+      "salmonella": "Negative"
+    }
+  },
+  "cas_number": "2124-57-4",
+  "einecs_number": "218-293-2",
+  "botanical_name": null,
+  "grade": ["Pharmaceutical Grade", "Food Grade", "Dietary Supplement Grade"],
+  "supplier": {
+    "name": "NattoPharma AS",
+    "company": "NattoPharma AS (Gnosis by Lesaffre subsidiary)",
+    "country": "Norway",
+    "manufacturing_location": "Ski, Norway",
+    "contact": {
+      "phone": "+47 64 9 4 95 00",
+      "email": "info@nattopharma.no",
+      "website": "https://www.menaq7.com"
+    },
+    "certifications": ["HACCP", "GMP", "ISO 22000", "ISO 9001"]
+  },
+  "certifications": ["Vegan Certified", "Vegetarian Certified", "Gluten-Free", "Soy-Free", "Dairy-Free", "Non-GMO", "GRAS Affirmed", "GMP Certified", "HACCP Certified"],
+  "regulatory_status": {
+    "fda": "GRAS - Generally Recognized as Safe (affirmed for use in foods and supplements)",
+    "efsa": "Approved as food ingredient, qualified presumption of safety (QPS)",
+    "novel_food": "Approved as Traditional Food - Novel Foods regulation",
+    "health_claims": "Supports bone health and maintenance of bone mineral density, supports cardiovascular health and normal bone function"
+  },
+  "allergen_information": "Free from major allergens. Gluten-free, dairy-free, soy-free. Suitable for vegetarians and vegans. Non-GMO verified.",
+  "gmo_status": "Non-GMO - produced from natural fermentation",
+  "applications": [
+    "Bone health and osteoporosis prevention supplements",
+    "Cardiovascular health formulations",
+    "Women's health supplements (particularly menopause and bone density)",
+    "Multivitamin and multimineral formulations",
+    "Functional beverages and fortified drinks",
+    "Fortified dairy products and plant-based alternatives",
+    "Nutritional bars and functional foods",
+    "Professional and clinical nutrition products",
+    "Pharmaceutical formulations",
+    "Veterinary supplements"
+  ],
+  "solubility": "Oil formulation is lipophilic (fat soluble); crystalline powder slightly soluble in water but best dispersed in fat-based systems",
+  "storage_conditions": "Store in a cool, dark place at temperatures below 25°C. Keep container tightly sealed and protected from light, heat, and moisture. Protect from oxygen exposure.",
+  "shelf_life": "24 months from date of manufacture when stored properly in sealed containers protected from light",
+  "packaging_options": [
+    "25 kg cartons (powder form)",
+    "10 kg bags with UV-protective packaging",
+    "5 kg aluminum foil bags",
+    "1 kg bags",
+    "Oil formulation in 5 kg and 25 kg containers",
+    "Custom packaging available"
+  ],
+  "commercial_information": {
+    "minimum_order_quantity": "10 kg",
+    "price_range": "Premium pricing - contact for quotation",
+    "lead_time": "4-6 weeks",
+    "available_regions": ["Europe", "North America", "Asia Pacific", "Global"],
+    "payment_terms": "Net 30-60 days for approved customers"
+  },
+  "documents": {
+    "coa": "Certificate of Analysis with HPLC chromatogram",
+    "sds": "Safety Data Sheet available",
+    "specs": "Detailed product specifications",
+    "certifications": "Vegan, Vegetarian, Gluten-Free, Soy-Free certificates",
+    "regulatory": "GRAS affirmation, FDA submissions, EFSA approval documentation, Drug Master File (DMF)"
+  },
+  "technical_data": {
+    "recommended_dosage": "45-180 mcg per day (typical range)",
+    "bioavailability": "Superior bioavailability compared to synthetic K2 and K1; extended serum half-life of approximately 3 days",
+    "stability": "Excellent stability when protected from light and oxygen",
+    "compatibility": "Compatible with most supplement and food formulations; works synergistically with vitamin D3 and calcium",
+    "fermentation_source": "Bacillus licheniformis (gram-positive bacteria)"
+  },
+  "images": [
+    "menaq7-powder.jpg",
+    "nattopharma-fermentation-facility.jpg",
+    "menaquinone-7-structure.png",
+    "bioavailability-comparison-chart.png"
+  ],
+  "manufacturing_process": "Natural fermentation of Bacillus licheniformis bacteria under controlled anaerobic conditions produces menaquinone-7. The fermentation broth is processed, extracted, and purified to obtain high-purity all-trans MK-7. Product is available as crystalline powder or in oil formulation.",
+  "quality_control": "Every batch analyzed by HPLC to verify menaquinone-7 content and all-trans purity. Heavy metals analysis by ICP-MS, microbiological testing, moisture analysis, and light stability testing conducted. Strain identity verification for fermentation source.",
+  "sustainability": "Manufactured using natural fermentation in renewable energy facility. Sustainable sourcing of fermentation media. Minimal waste production and environmental impact."
+}

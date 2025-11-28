@@ -1,0 +1,147 @@
+{
+  "id": "SPEC-005-BEF",
+  "name": "Hydrolyzed Beef Protein Isolate",
+  "brand": "Premium Grass-Fed Beef Collagen",
+  "type": "Specialty Protein",
+  "categories": ["Specialty Proteins", "Beef Collagen", "Carnivore Nutrition", "Connective Tissue Support", "Joint Health"],
+  "description": {
+    "short": "Premium hydrolyzed beef protein isolate sourced from 100% grass-fed cattle, rich in glycine and collagen peptides with 90-95% protein purity for connective tissue, joint, and collagen-building applications.",
+    "full": "Hydrolyzed Beef Protein Isolate represents a premium specialty protein ingredient derived from bovine collagen sourced exclusively from grass-fed, pasture-raised cattle. This exceptional ingredient is produced through an advanced hydrolysis and ultra-filtration process that breaks down native collagen into high-concentration functional peptides enriched in glycine, proline, and hydroxyproline - amino acids critical for connective tissue synthesis, collagen production, and structural protein support throughout the body. The exclusive hydrolysis process selectively splits collagen molecules into bioactive peptides with optimized molecular weight ranges, creating a highly concentrated source of collagen-derived amino acids that support joint health, bone density, skin elasticity, gut lining integrity, and connective tissue repair. Hydrolyzed Beef Protein Isolate delivers 90-95% protein content with minimal fat, carbohydrates, and lactose, providing a clean, carnivore-friendly protein source ideal for consumers following low-carb, paleo, keto, and carnivore dietary patterns. The ingredient is characterized by its rich brown color, distinctive savory flavor derived from beef collagen, and excellent heat stability making it suitable for both beverage applications and high-temperature food manufacturing processes. Unlike other protein sources, Hydrolyzed Beef Protein Isolate provides exceptional concentrations of specific amino acids: glycine comprises approximately 18-20% of the total amino acid profile (compared to 3-5% in other proteins), proline and hydroxyproline together constitute 17-20%, and arginine comprises approximately 8-10%. These amino acids collectively provide unmatched support for collagen synthesis, connective tissue repair, bone health, gut barrier function, and joint structural integrity. The ingredient is produced under strict GMP protocols in FDA-registered facilities using proprietary hydrolysis technology that eliminates heavy metals and contaminants while preserving the functional peptide structure. Rigorous testing protocols verify the absence of heavy metals (lead, mercury, arsenic, cadmium), microbiological safety, allergen absence, and amino acid profile consistency. Grass-fed sourcing ensures superior micronutrient profiles including higher conjugated linoleic acid (CLA) and omega-3 fatty acid ratios compared to conventional beef collagen. Applications include collagen-boosting dietary supplements, joint health and mobility support formulations, connective tissue repair products, bone health supplements, skin beauty-from-within products, gut health and intestinal integrity support, carnivore and paleo nutrition supplements, sports nutrition for recovery and injury prevention, and specialized nutrition for populations with connective tissue concerns including athletes, aging populations, and those with joint health challenges."
+  },
+  "specifications": {
+    "purity": "90-95% protein (on dry basis)",
+    "form": "Fine powder",
+    "color": "Light to medium brown",
+    "particle_size": "95% pass 60 mesh",
+    "moisture": "Maximum 5.0%",
+    "ph_value": "5.5-7.0 (1% solution)",
+    "assay": "Total protein content 90-95% (dry weight)",
+    "fat_content": "< 1.5%",
+    "ash_content": "5.0-7.0%",
+    "carbohydrate_content": "< 1.0%",
+    "glycine_content": "18-20%",
+    "proline_content": "9-10%",
+    "hydroxyproline_content": "8-10%",
+    "arginine_content": "8-10%",
+    "heavy_metals": {
+      "lead": "< 1 ppm",
+      "arsenic": "< 0.5 ppm",
+      "mercury": "< 0.1 ppm",
+      "cadmium": "< 0.5 ppm"
+    },
+    "microbiological": {
+      "total_plate_count": "< 10,000 CFU/g",
+      "yeast_mold": "< 100 CFU/g",
+      "e_coli": "Negative",
+      "salmonella": "Negative",
+      "staphylococcus_aureus": "< 100 CFU/g"
+    }
+  },
+  "cas_number": "9007-34-5",
+  "einecs_number": "232-697-4",
+  "botanical_name": null,
+  "grade": ["Food Grade", "Dietary Supplement Grade", "Pharmaceutical Grade", "Sports Nutrition Grade"],
+  "supplier": {
+    "name": "Premium Beef Collagen Manufacturers",
+    "company": "Various suppliers specializing in grass-fed collagen (e.g., Transparent Labs, Vital Proteins sourcing, custom manufacturers)",
+    "country": "United States, Argentina, Australia, Ireland",
+    "manufacturing_location": "USA facilities (primary); Processing in USDA-inspected facilities for grass-fed sourcing",
+    "contact": {
+      "phone": "Contact supplier directly",
+      "email": "sales@beef-collagen-supplier.com",
+      "website": "https://www.grassfedbeefcollagen.com"
+    },
+    "certifications": ["USDA Grass-Fed Verified", "FDA Registered", "GMP", "ISO 9001", "Kosher", "Halal", "Gluten-Free"]
+  },
+  "certifications": ["Grass-Fed Verified", "Kosher", "Halal", "Non-GMO", "GMP Certified", "FDA GRAS", "Gluten-Free", "Dairy-Free", "ISO 9001"],
+  "regulatory_status": {
+    "fda": "GRAS - FDA approved for food and dietary supplement use",
+    "efsa": "Approved as food ingredient",
+    "novel_food": "Not applicable - established ingredient",
+    "health_claims": "Supports joint health, supports collagen production, supports connective tissue health, supports skin health"
+  },
+  "allergen_information": "Does not contain milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, soy, or gluten. Completely dairy-free. Sourced from beef cattle - those with beef sensitivities should avoid. Free from major allergens for most populations.",
+  "gmo_status": "Non-GMO (derived from grass-fed cattle)",
+  "applications": [
+    "Collagen-boosting dietary supplements",
+    "Joint health and mobility support formulations",
+    "Connective tissue repair and support products",
+    "Bone health and density support supplements",
+    "Skin elasticity and beauty-from-within products",
+    "Gut health and intestinal barrier support",
+    "Sports nutrition and recovery formulations",
+    "Injury prevention and rehabilitation nutrition",
+    "Carnivore and paleo nutrition supplements",
+    "Keto-friendly protein products",
+    "Age-related tissue support supplements",
+    "Collagen peptide-enhanced beverages"
+  ],
+  "solubility": "Highly soluble in water with minimal residue, excellent dispersibility in warm and cold liquids, good flavor profile in savory beverages, minimal grittiness",
+  "storage_conditions": "Store in a cool, dry place below 25°C. Keep container tightly sealed. Protect from moisture and humidity. Store away from strong odors to preserve flavor profile.",
+  "shelf_life": "24-36 months from date of manufacture when stored in sealed original packaging under recommended storage conditions",
+  "packaging_options": [
+    "25 kg fiber drums with PE liner",
+    "20 kg cartons with PE inner bags",
+    "10 kg bags",
+    "5 kg bags",
+    "2.27 kg (5 lb) retail pouches",
+    "Custom bulk packaging available"
+  ],
+  "commercial_information": {
+    "minimum_order_quantity": "100 kg",
+    "price_range": "Premium pricing for grass-fed - contact for quotation",
+    "lead_time": "3-5 weeks (grass-fed sourcing dependent)",
+    "available_regions": ["North America", "Europe", "Asia Pacific", "Global"],
+    "payment_terms": "Net 30-60 days for approved accounts"
+  },
+  "documents": {
+    "coa": "Certificate of Analysis per batch including amino acid profile verification",
+    "sds": "Safety Data Sheet (MSDS) available",
+    "specs": "Complete technical specification sheet and product data",
+    "certifications": "Grass-Fed Verified, GMP, ISO, Kosher, Halal certificates",
+    "regulatory": "FDA GRAS documentation, regulatory dossier",
+    "grass_fed_verification": "Third-party grass-fed certification documentation"
+  },
+  "technical_data": {
+    "recommended_dosage": "10-20 grams per serving (dosage depends on application)",
+    "bioavailability": "High bioavailability for amino acids; glycine, proline, and hydroxyproline readily absorbed",
+    "stability": "Very stable under recommended storage; tolerates heat well",
+    "compatibility": "Excellent compatibility with vitamins, minerals, and other supplement ingredients; works well in fortified foods"
+  },
+  "images": [
+    "hydrolyzed_beef_protein_powder.jpg",
+    "amino_acid_profile_chart.png",
+    "grass_fed_cattle_source.jpg",
+    "gmp_certification.pdf"
+  ],
+  "manufacturing_process": "Grass-fed beef cattle bones, cartilage, and collagen-rich tissues are cleaned and prepared. Native collagen is selectively extracted through controlled hydrolysis using food-grade enzymes and processes. The hydrolyzed collagen peptides undergo ultra-filtration and purification to remove impurities, heavy metals, and non-peptide materials. Spray-drying at optimized temperatures preserves peptide functionality, followed by milling to achieve consistent fine powder.",
+  "quality_control": "Each batch tested for protein and amino acid profile (HPLC), heavy metals comprehensive screening (ICP-MS), microbiological safety (plate count, pathogens), moisture content, fat content, grass-fed verification, and shelf-life stability confirmation.",
+  "sustainability": "Sourced exclusively from grass-fed, pasture-raised cattle operations using regenerative agriculture practices. Animal welfare and environmental stewardship emphasized. Facilities implement ISO 14001 environmental management standards.",
+  "amino_acid_profile": {
+    "glycine": "18-20%",
+    "proline": "9-10%",
+    "hydroxyproline": "8-10%",
+    "arginine": "8-10%",
+    "alanine": "8-9%",
+    "aspartic_acid": "5-6%",
+    "glutamic_acid": "7-8%",
+    "leucine": "2-3%",
+    "isoleucine": "1.0-1.5%",
+    "valine": "1.5-2.0%",
+    "lysine": "3.5-4.5%",
+    "methionine": "0.8-1.2%"
+  },
+  "collagen_peptide_focus": {
+    "characteristic_amino_acids": "Glycine, proline, hydroxyproline, arginine",
+    "collagen_support": "Exceptional amino acid profile for collagen synthesis and connective tissue support",
+    "limitation": "Lower branched-chain amino acids (BCAAs) compared to whey - should not be sole protein source for muscle building",
+    "complementary_use": "Often combined with other proteins for complete amino acid profile"
+  },
+  "grass_fed_benefits": [
+    "Higher CLA (Conjugated Linoleic Acid) content",
+    "Improved omega-3 to omega-6 ratio",
+    "Higher micronutrient density (minerals, vitamins)",
+    "Clean sourcing without hormones or antibiotics",
+    "Environmental and animal welfare considerations"
+  ]
+}

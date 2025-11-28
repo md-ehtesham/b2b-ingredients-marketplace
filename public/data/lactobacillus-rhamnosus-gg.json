@@ -1,0 +1,108 @@
+{
+  "id": "lactobacillus-rhamnosus-gg",
+  "name": "Lactobacillus rhamnosus GG (LGG)",
+  "brand": "LGG",
+  "type": "Probiotic Strain",
+  "categories": ["Probiotics", "Digestive Health", "Immune Support", "Functional Ingredients"],
+  "description": {
+    "short": "The world's most studied probiotic strain with over 1,200 scientific publications, renowned for digestive and immune health benefits.",
+    "full": "Lactobacillus rhamnosus GG (ATCC 53103) is the most extensively researched probiotic strain globally, with over 1,200 scientific studies and 300+ clinical trials demonstrating its safety and efficacy. Originally isolated in 1983 by Drs. Sherwood Gorbach and Barry Goldin, LGG has become the gold standard in probiotic supplementation. This robust strain exhibits exceptional survivability through gastric acid and bile, successfully colonizing the intestinal tract where it supports digestive function, enhances immune response, and helps maintain healthy gut microbiota balance. LGG's unique pili structures enable strong adhesion to intestinal epithelial cells, prolonging its beneficial effects. Clinical evidence supports LGG's role in reducing the duration and severity of infectious diarrhea, preventing antibiotic-associated diarrhea, supporting respiratory health, and maintaining overall immune function. The strain is naturally resistant to many antibiotics, making it suitable for co-administration during antibiotic therapy. Manufactured under strict cGMP conditions with guaranteed potency through expiration, LGG is stable in various formulation matrices."
+  },
+  "specifications": {
+    "purity": "Single strain purity > 98%",
+    "form": "Freeze-dried powder",
+    "color": "Light beige to cream",
+    "potency": "200 billion CFU/gram minimum",
+    "moisture": "Maximum 5.0%",
+    "viability": "Guaranteed CFU through expiration date",
+    "colony_count": "> 200 billion CFU/g at manufacture",
+    "heavy_metals": {
+      "lead": "< 0.5 ppm",
+      "arsenic": "< 0.5 ppm",
+      "mercury": "< 0.1 ppm",
+      "cadmium": "< 0.5 ppm"
+    },
+    "microbiological": {
+      "yeast_mold": "< 100 CFU/g",
+      "e_coli": "Negative",
+      "salmonella": "Negative per 25g",
+      "s_aureus": "Negative per 10g",
+      "coliforms": "< 10 CFU/g"
+    }
+  },
+  "cas_number": null,
+  "einecs_number": null,
+  "botanical_name": null,
+  "grade": ["Pharmaceutical Grade", "Food Grade", "Dietary Supplement Grade"],
+  "supplier": {
+    "name": "Chr. Hansen (Valio License)",
+    "company": "Chr. Hansen A/S",
+    "country": "Denmark / Finland",
+    "manufacturing_location": "Denmark, cGMP facility",
+    "contact": {
+      "phone": "+45 45 74 74 74",
+      "email": "probiotics@chr-hansen.com",
+      "website": "https://www.chr-hansen.com"
+    },
+    "certifications": ["ISO 9001", "ISO 22000", "FSSC 22000", "GMP", "Kosher", "Halal"]
+  },
+  "certifications": ["Kosher", "Halal", "Non-GMO", "Gluten-Free", "Vegan", "GRAS", "QPS Status (EU)", "cGMP"],
+  "regulatory_status": {
+    "fda": "GRAS (GRN 000049)",
+    "efsa": "QPS (Qualified Presumption of Safety)",
+    "novel_food": "Not applicable - history of safe use",
+    "health_claims": "Supports digestive and immune health (structure-function claims allowed)"
+  },
+  "allergen_information": "Free from major allergens. Dairy-free production available. Does not contain milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, or soybeans.",
+  "gmo_status": "Non-GMO",
+  "applications": [
+    "Probiotic dietary supplements",
+    "Functional foods and beverages",
+    "Infant and children's nutrition",
+    "Women's health products",
+    "Immune support formulations",
+    "Digestive health products",
+    "Medical nutrition",
+    "Pharmaceutical applications"
+  ],
+  "solubility": "Dispersible in water and aqueous solutions",
+  "storage_conditions": "Store frozen at -18°C or below for maximum stability. Refrigerated storage (2-8°C) acceptable for shorter periods. Protect from moisture and oxygen.",
+  "shelf_life": "24 months at -18°C, 12 months at 2-8°C with guaranteed potency",
+  "packaging_options": [
+    "1 kg aluminum foil bags with desiccant",
+    "5 kg aluminum foil bags",
+    "10 kg fiber drums with dry ice",
+    "Custom packaging for specific applications"
+  ],
+  "commercial_information": {
+    "minimum_order_quantity": "1 kg",
+    "price_range": "Contact for quotation (premium probiotic pricing)",
+    "lead_time": "4-6 weeks",
+    "available_regions": ["Global"],
+    "payment_terms": "Net 30 days for qualified accounts"
+  },
+  "documents": {
+    "coa": "Certificate of Analysis with viable count per batch",
+    "sds": "Safety Data Sheet available",
+    "specs": "Detailed product specifications",
+    "certifications": "Kosher, Halal, GRAS, QPS certificates",
+    "regulatory": "GRAS documentation, safety dossier, clinical study summaries"
+  },
+  "technical_data": {
+    "recommended_dosage": "1-10 billion CFU per serving",
+    "bioavailability": "High survivability through GI tract, excellent colonization",
+    "stability": "Excellent stability in various matrices with proper formulation",
+    "compatibility": "Compatible with most dietary supplement formats"
+  },
+  "images": [
+    "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=800",
+    "https://images.unsplash.com/photo-1576671081837-49000212a370?w=800"
+  ],
+  "manufacturing_process": "Fermentation under controlled conditions, freeze-drying to preserve viability",
+  "quality_control": "Strain identity verified by DNA fingerprinting, potency tested throughout shelf life",
+  "sustainability": {
+    "eco_friendly": true,
+    "carbon_neutral": false,
+    "sustainable_sourcing": true
+  }
+}

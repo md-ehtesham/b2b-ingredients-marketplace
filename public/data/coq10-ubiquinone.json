@@ -1,0 +1,107 @@
+{
+  "id": "coq10-ubiquinone",
+  "name": "Coenzyme Q10 (Ubiquinone) 98%",
+  "brand": null,
+  "type": "Functional Ingredient",
+  "categories": ["Antioxidants", "Cardiovascular Health", "Energy Support", "Anti-Aging"],
+  "description": {
+    "short": "High-purity Coenzyme Q10 (ubiquinone) at 98% minimum purity, a vital antioxidant and cellular energy cofactor for cardiovascular and mitochondrial health.",
+    "full": "Coenzyme Q10 (CoQ10), also known as ubiquinone, is a lipid-soluble benzoquinone compound naturally present in every cell of the human body, with highest concentrations in the heart, liver, kidneys, and pancreas. As an essential component of the mitochondrial electron transport chain, CoQ10 plays a critical role in cellular energy (ATP) production while simultaneously functioning as a powerful antioxidant, protecting cells from oxidative damage. This pharmaceutical-grade CoQ10 is manufactured through bacterial fermentation, yielding the trans-isomer form identical to endogenous human CoQ10, ensuring superior bioavailability and efficacy. CoQ10 levels naturally decline with age and are depleted by statin medications, making supplementation beneficial for cardiovascular health, exercise performance, migraine prevention, and overall cellular vitality. The 98% purity standard ensures minimal impurities while maintaining the characteristic orange-yellow color. Available in crystalline powder form for use in softgels, tablets, and functional foods."
+  },
+  "specifications": {
+    "purity": "98.0% minimum (HPLC)",
+    "form": "Orange-yellow crystalline powder",
+    "color": "Orange to yellow-orange",
+    "particle_size": "90% through 60 mesh",
+    "moisture": "Maximum 0.2%",
+    "trans_isomer": "> 99%",
+    "residual_solvents": "< 0.5%",
+    "heavy_metals": {
+      "lead": "< 1.0 ppm",
+      "arsenic": "< 1.0 ppm",
+      "mercury": "< 0.1 ppm",
+      "cadmium": "< 1.0 ppm"
+    },
+    "microbiological": {
+      "total_plate_count": "< 1,000 CFU/g",
+      "yeast_mold": "< 100 CFU/g",
+      "e_coli": "Negative",
+      "salmonella": "Negative per 25g"
+    }
+  },
+  "cas_number": "303-98-0",
+  "einecs_number": "206-147-9",
+  "botanical_name": null,
+  "grade": ["USP/NF", "Pharmaceutical Grade", "Food Grade"],
+  "supplier": {
+    "name": "Kaneka Corporation / Various Manufacturers",
+    "company": "CoQ10 Manufacturers",
+    "country": "Japan / China",
+    "manufacturing_location": "Fermentation facilities",
+    "contact": {
+      "phone": "+81-XX-XXXX-XXXX",
+      "email": "sales@coq10.com",
+      "website": "https://www.coenzymeq10.com"
+    },
+    "certifications": ["cGMP", "ISO 9001", "ISO 22000", "Kosher", "Halal"]
+  },
+  "certifications": ["USP Verified", "Kosher", "Halal", "Non-GMO", "Vegan", "cGMP", "ISO 22000"],
+  "regulatory_status": {
+    "fda": "GRAS",
+    "efsa": "Approved novel food ingredient",
+    "novel_food": "Authorized under EU Regulation 2015/2283",
+    "health_claims": "Supports cardiovascular health and energy production"
+  },
+  "allergen_information": "Free from all major allergens. Does not contain milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, soybeans, or gluten.",
+  "gmo_status": "Non-GMO",
+  "applications": [
+    "Cardiovascular health supplements",
+    "Energy and vitality formulations",
+    "Anti-aging products",
+    "Antioxidant supplements",
+    "Sports nutrition",
+    "Cognitive health products",
+    "Statin adjunct therapy",
+    "Functional foods and beverages"
+  ],
+  "solubility": "Insoluble in water, soluble in oils and lipophilic solvents",
+  "storage_conditions": "Store in tightly sealed containers in a cool, dry place. Temperature: below 25°C. Protect from light, heat, and oxygen. Nitrogen blanketing recommended.",
+  "shelf_life": "36 months when stored under recommended conditions",
+  "packaging_options": [
+    "1 kg aluminum foil bags with nitrogen",
+    "5 kg fiber drums with nitrogen flush",
+    "25 kg fiber drums with nitrogen",
+    "Custom packaging available"
+  ],
+  "commercial_information": {
+    "minimum_order_quantity": "1 kg",
+    "price_range": "$450-750 per kg depending on purity, source, and volume",
+    "lead_time": "4-6 weeks",
+    "available_regions": ["Global"],
+    "payment_terms": "Net 30 days for qualified accounts; LC accepted"
+  },
+  "documents": {
+    "coa": "Certificate of Analysis with HPLC chromatogram",
+    "sds": "Safety Data Sheet available",
+    "specs": "USP/NF specifications",
+    "certifications": "Kosher, Halal, cGMP certificates",
+    "regulatory": "GRAS documentation, novel food authorization"
+  },
+  "technical_data": {
+    "recommended_dosage": "30-200 mg per day",
+    "bioavailability": "Enhanced with oils or emulsification technology",
+    "stability": "Sensitive to light and oxygen; requires protective formulation",
+    "compatibility": "Best in oil-based softgels or with absorption enhancers"
+  },
+  "images": [
+    "https://images.unsplash.com/photo-1587049016823-69f84e8d99a8?w=800",
+    "https://images.unsplash.com/photo-1471864190281-a93a3070b6de?w=800"
+  ],
+  "manufacturing_process": "Bacterial fermentation using selected microorganisms, extraction, purification, crystallization",
+  "quality_control": "HPLC purity analysis, isomer verification, heavy metals, microbiological testing",
+  "sustainability": {
+    "eco_friendly": true,
+    "carbon_neutral": false,
+    "sustainable_sourcing": true
+  }
+}

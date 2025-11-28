@@ -1,0 +1,138 @@
+{
+  "id": "SPEC-003-ROU",
+  "name": "NUTRALYS Pea Protein Isolate",
+  "brand": "Roquette NUTRALYS",
+  "type": "Specialty Protein",
+  "categories": ["Specialty Proteins", "Plant-Based Proteins", "Pea Protein", "Vegan Proteins", "Sports Nutrition"],
+  "description": {
+    "short": "Premium plant-based pea protein isolate with 85% protein content, complete amino acid profile with 98% digestibility and AMINO SCORE of 93, ideal for vegan sports nutrition and clean-label food formulations.",
+    "full": "NUTRALYS Pea Protein Isolate represents Roquette's cutting-edge specialty protein solution for plant-based nutrition, derived from yellow pea (Pisum sativum) using proprietary extraction and purification technology. This premium ingredient delivers approximately 85% protein content on a dry matter basis, making it one of the most concentrated plant-based protein sources available for commercial food and supplement manufacturing. The patented NUTRALYS process selectively isolates pure pea protein while removing non-protein components including starch, fiber, and lipids, resulting in a highly functional ingredient with exceptional nutritional profile and clean flavor characteristics. NUTRALYS Pea Protein Isolate provides a complete amino acid profile containing all 9 essential amino acids in optimal ratios, with a WHO-compliant Amino Acid Score of 93 for adults, demonstrating nutritional adequacy comparable to animal-derived proteins. The ingredient features exceptional digestibility of approximately 98%, matching or exceeding the digestibility of premium animal protein sources including whey and casein. This plant-based specialty protein is particularly rich in leucine and other branched-chain amino acids crucial for muscle protein synthesis, making it highly suitable for sports nutrition, muscle-building, and post-workout recovery applications. The fine powder form (85% passing through 40 mesh) disperses easily in aqueous solutions, milk alternatives, and functional beverage matrices with minimal off-flavors or grittiness. NUTRALYS is naturally free from allergenic proteins including gluten, soy, and dairy, providing safe formulation options for allergen-restricted populations. The ingredient has received FDA GRAS notification (2015) confirming its safety for use in a diverse range of food and dietary supplement applications. Roquette offers multiple NUTRALYS product variants optimized for different functional requirements: S85 Plus variants provide exceptional solubility across wide pH ranges for beverages; F85 variants deliver functional properties for gelling, emulsification, and textural applications. All NUTRALYS grades are non-GMO verified and sustainably sourced from European pea cultivation. The ingredient is suitable for sports nutrition supplements, plant-based protein powders, functional beverages, vegan muscle-building products, meal replacements, snack bars, fortified foods, and clinical nutrition applications targeting vegan and allergen-conscious consumers."
+  },
+  "specifications": {
+    "purity": "85% protein (on dry matter basis)",
+    "form": "Fine powder",
+    "color": "Pale cream to light tan",
+    "particle_size": "85% pass 40 mesh (fine)",
+    "moisture": "Maximum 7.0%",
+    "ph_value": "5.5-7.0 (1% solution)",
+    "assay": "Total protein minimum 80% (dry basis)",
+    "ash_content": "Maximum 5.0%",
+    "starch_content": "< 2.0%",
+    "fiber_content": "< 1.0%",
+    "fat_content": "Maximum 6.0% (extractable fat < 1%)",
+    "amino_acid_score": "93 (WHO reference for adults)",
+    "heavy_metals": {
+      "lead": "< 2 ppm",
+      "arsenic": "< 0.5 ppm",
+      "mercury": "< 0.1 ppm",
+      "cadmium": "< 0.5 ppm"
+    },
+    "microbiological": {
+      "total_plate_count": "< 50,000 CFU/g",
+      "yeast_mold": "< 500 CFU/g",
+      "e_coli": "Negative",
+      "salmonella": "Negative",
+      "staphylococcus_aureus": "Negative"
+    }
+  },
+  "cas_number": null,
+  "einecs_number": null,
+  "botanical_name": "Pisum sativum L. (Yellow pea)",
+  "grade": ["Food Grade", "Dietary Supplement Grade", "Cosmetic Grade"],
+  "supplier": {
+    "name": "Roquette Freres",
+    "company": "Roquette",
+    "country": "France",
+    "manufacturing_location": "Roquette facilities in France and Europe (Lestrem, Beinheim, France; additional European sites)",
+    "contact": {
+      "phone": "+33 (0) 3 21 63 36 36",
+      "email": "contact@roquette.com",
+      "website": "https://www.roquette.com"
+    },
+    "certifications": ["ISO 9001", "ISO 22000", "FSSC 22000", "GMP", "Kosher", "Halal", "Non-GMO Project Verified"]
+  },
+  "certifications": ["Non-GMO Project Verified", "FDA GRAS (GRN 000588)", "Kosher", "Halal", "Vegan", "Gluten-Free", "Soy-Free", "GMP", "ISO 9001", "ISO 22000"],
+  "regulatory_status": {
+    "fda": "GRAS - FDA GRAS notification received (GRN 000588, 2015)",
+    "efsa": "Approved as food ingredient",
+    "novel_food": "Not applicable - established ingredient with long history of use",
+    "health_claims": "Supports muscle growth and maintenance, supports amino acid requirements for plant-based athletes"
+  },
+  "allergen_information": "Free from major allergens including milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, and soy. Does not contain gluten. Naturally free from dairy and egg proteins.",
+  "gmo_status": "Non-GMO Project Verified - sourced from non-GMO European pea cultivation",
+  "applications": [
+    "Plant-based protein powder supplements",
+    "Vegan sports nutrition and muscle-building formulations",
+    "Plant-based ready-to-drink beverages and shakes",
+    "Functional beverage fortification (plant-based milk alternatives)",
+    "Vegan meal replacement products",
+    "Protein-enriched snack bars and energy products",
+    "Clean-label food fortification",
+    "Allergen-free nutrition products",
+    "Clinical and medical nutrition (plant-based options)",
+    "Fitness and recovery supplements for vegans",
+    "Endurance and strength training products",
+    "Smoothie bowls and superfood blends"
+  ],
+  "solubility": "Soluble to dispersible in water and aqueous solutions across pH 5.5-7.0. Enhanced solubility in S85 Plus variants. Good dispersibility with minimal clumping. Slight plant-forward flavor.",
+  "storage_conditions": "Store in a cool, dry place below 25°C. Keep container tightly sealed. Protect from moisture, humidity, and strong odors. Store in airtight containers.",
+  "shelf_life": "24 months from date of manufacture when stored in sealed, original packaging under recommended dry storage conditions",
+  "packaging_options": [
+    "25 kg fiber drums with PE liner",
+    "20 kg cartons with PE inner bags",
+    "10 kg bags",
+    "5 kg bags",
+    "1 kg sample bags",
+    "Custom bulk packaging available upon request"
+  ],
+  "commercial_information": {
+    "minimum_order_quantity": "100 kg",
+    "price_range": "Contact for quotation (premium plant-based pricing)",
+    "lead_time": "2-4 weeks for standard orders",
+    "available_regions": ["Europe", "North America", "Asia Pacific", "Global"],
+    "payment_terms": "Net 30-60 days for established customers"
+  },
+  "documents": {
+    "coa": "Certificate of Analysis per batch with amino acid profile",
+    "sds": "Safety Data Sheet (MSDS) available",
+    "specs": "Product specification sheet and technical documentation",
+    "certifications": "Non-GMO, FDA GRAS, Kosher, Halal, GMP, ISO certificates",
+    "regulatory": "FDA GRAS GRN 000588 notification, regulatory dossiers",
+    "nutritional_analysis": "Complete amino acid profile and nutritional breakdown"
+  },
+  "technical_data": {
+    "recommended_dosage": "20-40 grams per serving depending on application",
+    "bioavailability": "High digestibility of 98% - comparable to whey and casein proteins",
+    "stability": "Stable under recommended storage conditions; hygroscopic - protect from moisture",
+    "compatibility": "Compatible with vitamins, minerals, and functional ingredients in plant-based formulations"
+  },
+  "images": [
+    "nutralys_pea_protein_powder.jpg",
+    "amino_acid_profile_chart.png",
+    "plant_source_diagram.jpg",
+    "gras_notification.pdf"
+  ],
+  "manufacturing_process": "Yellow peas are cleaned and prepared. Native proteins are selectively extracted using proprietary aqueous extraction technology, followed by concentration and purification using membrane filtration (ultrafiltration and microfiltration) to remove non-protein components including starch, lipids, and fiber. The purified protein is spray-dried at controlled temperatures and milled to achieve fine powder consistency.",
+  "quality_control": "Every batch tested for protein content and amino acid profile (HPLC), heavy metals analysis (ICP-MS), microbiological testing, moisture content, ash content, functional properties assessment, and allergen verification to guarantee consistency and safety.",
+  "sustainability": "Sustainably sourced from European pea cultivation using responsible agricultural practices. Non-GMO verified sourcing. Roquette facilities operate under ISO 14001 environmental management standards with carbon footprint reduction initiatives.",
+  "amino_acid_profile": {
+    "leucine": "8.0-8.5%",
+    "isoleucine": "4.2-4.6%",
+    "valine": "4.5-5.0%",
+    "lysine": "7.0-7.5%",
+    "methionine": "1.5-1.8%",
+    "cystine": "1.2-1.5%",
+    "phenylalanine": "4.0-4.5%",
+    "tyrosine": "3.5-4.0%",
+    "threonine": "3.8-4.2%",
+    "tryptophan": "1.0-1.2%",
+    "histidine": "2.0-2.3%",
+    "arginine": "7.5-8.0%"
+  },
+  "product_variants": {
+    "S85_Plus": "Maximum solubility across wide pH range for beverage applications",
+    "F85M": "Functional properties including gelling and emulsification",
+    "F85F": "Fine particle size optimized for wet applications",
+    "F85G": "Enhanced gelling properties for textured food applications"
+  }
+}

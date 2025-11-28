@@ -1,0 +1,111 @@
+{
+  "id": "MIN-002-ALB",
+  "name": "Ferrochel Iron Bisglycinate Chelate",
+  "brand": "Ferrochel by Albion Minerals",
+  "type": "Branded Ingredient",
+  "categories": ["Minerals", "Chelated Minerals", "Iron Supplements", "Dietary Supplements", "Women's Health"],
+  "description": {
+    "short": "Premium chelated iron delivering superior bioavailability with up to 5x better absorption than ferrous sulfate, the most clinically studied iron bisglycinate chelate.",
+    "full": "Ferrochel is Albion Minerals' flagship iron ingredient and the gold standard in iron supplementation. As a fully reacted iron bisglycinate chelate bearing the TRAACS (The Real Amino Acid Chelate System) certification, Ferrochel offers dramatically superior bioavailability compared to traditional inorganic iron salts. The chelation process creates a protective organic molecule where iron is bonded to two glycine amino acids, allowing the iron atom to pass through the digestive system intact and be absorbed efficiently in the small intestine without competing with phytates, polyphenols, and other absorption inhibitors. With more than 80 published human studies and 20 scientific publications supporting its efficacy and safety, Ferrochel has undergone extensive clinical research demonstrating superior absorption and tolerability. The product delivers up to 5 times better bioavailability compared to ferrous sulfate while significantly reducing gastrointestinal side effects including stomach upset, constipation, and nausea. The molecular weight is maintained under 800 Daltons with a neutral charge, ensuring optimal absorption through intestinal cells. Ferrochel is manufactured by Balchem Corporation in the United States using a proprietary patented chelation process that guarantees consistent quality and molecular identity batch after batch. The ingredient is particularly beneficial for populations at risk of iron deficiency including pregnant women, menstruating women, vegetarians and vegans, athletes, and individuals with increased iron requirements or compromised absorption. Unlike traditional iron supplements, Ferrochel does not cause teeth staining, metallic taste, or significant gastric upset, making it suitable for sensitive individuals and those who cannot tolerate conventional iron supplements. The product can be taken with or without food, and absorption is naturally regulated by body iron stores with greater levels absorbed by individuals with lower iron status. Ferrochel is certified TRAACS, Kosher, Halal, Non-GMO, Vegan, and GMP manufactured, making it suitable for diverse populations and dietary requirements."
+  },
+  "specifications": {
+    "iron_content": "20% elemental iron (as iron bisglycinate chelate)",
+    "form": "Off-white to tan fine powder",
+    "color": "Off-white to khaki-tan",
+    "molecular_weight": "< 800 Daltons",
+    "particle_size": "90% through 60 mesh",
+    "moisture": "Maximum 5.0% (Loss on Drying)",
+    "ph_value": "6.0-7.5 (1% aqueous solution)",
+    "assay": "18.0-22.0% elemental iron",
+    "heavy_metals": {
+      "lead": "< 2 ppm",
+      "arsenic": "< 1 ppm",
+      "mercury": "< 0.1 ppm",
+      "cadmium": "< 1 ppm"
+    },
+    "microbiological": {
+      "total_plate_count": "< 1,000 CFU/g",
+      "yeast_mold": "< 100 CFU/g",
+      "e_coli": "Negative",
+      "salmonella": "Negative",
+      "staphylococcus_aureus": "Absent"
+    }
+  },
+  "cas_number": "20150-34-9",
+  "einecs_number": "243-513-5",
+  "botanical_name": null,
+  "grade": ["Food Grade", "Pharmaceutical Grade", "USP Grade", "Dietary Supplement Grade"],
+  "supplier": {
+    "name": "Balchem Corporation - Albion Minerals Division",
+    "company": "Balchem Human Nutrition & Health",
+    "country": "United States",
+    "manufacturing_location": "Ogden, Utah, USA",
+    "contact": {
+      "phone": "+1 845-326-5600",
+      "email": "hnh@balchem.com",
+      "website": "https://balchem.com/hnh/mn/albion-minerals/"
+    },
+    "certifications": ["ISO 9001", "ISO 14001", "GMP", "FSSC 22000", "Kosher", "Halal"]
+  },
+  "certifications": ["TRAACS Certified", "Kosher Certified", "Halal Certified", "Non-GMO Verified", "GMP Certified", "GRAS Self-Affirmed", "Vegan Certified", "ISO 9001"],
+  "regulatory_status": {
+    "fda": "GRAS - Self-Affirmed for use in foods and supplements",
+    "efsa": "Approved as iron source in food fortification",
+    "novel_food": "Not applicable - history of safe use",
+    "health_claims": "Supports normal iron levels, helps reduce fatigue, supports energy production"
+  },
+  "allergen_information": "Free from major allergens. Gluten-free, dairy-free, soy-free. Suitable for vegetarians and vegans. Non-GMO Verified.",
+  "gmo_status": "Non-GMO Verified",
+  "applications": [
+    "Prenatal vitamins and pregnancy supplements",
+    "Women's health supplements",
+    "Iron deficiency anemia supplements",
+    "Multivitamin and multimineral formulations",
+    "Sports nutrition and performance products",
+    "Vegan and vegetarian iron supplements",
+    "Infant formula fortification",
+    "Food fortification (cereals, energy bars, beverages)",
+    "Functional foods and fortified juices",
+    "Recovery and endurance products"
+  ],
+  "solubility": "Water soluble with minimal reactivity",
+  "storage_conditions": "Store in a cool, dry place below 25°C. Keep container tightly sealed. Protect from moisture and direct light. Store away from heat sources.",
+  "shelf_life": "36 months from date of manufacture when stored properly in sealed containers",
+  "packaging_options": [
+    "25 kg fiber drums with PE liner",
+    "10 kg cartons with PE inner bags",
+    "5 kg bags",
+    "1 kg aluminum foil bags",
+    "Custom packaging available"
+  ],
+  "commercial_information": {
+    "minimum_order_quantity": "50 kg",
+    "price_range": "Premium pricing - contact for quotation",
+    "lead_time": "3-5 weeks",
+    "available_regions": ["North America", "Europe", "Asia Pacific", "Latin America", "Global"],
+    "payment_terms": "Net 30-60 days for approved accounts"
+  },
+  "documents": {
+    "coa": "Batch-specific Certificate of Analysis",
+    "sds": "Safety Data Sheet available",
+    "specs": "Complete product specifications",
+    "certifications": "TRAACS, Kosher, Halal, Non-GMO certificates",
+    "regulatory": "GRAS dossier, regulatory support documentation, FDA clearance letters"
+  },
+  "technical_data": {
+    "recommended_dosage": "18-27 mg elemental iron per day (adults), 27 mg per day (pregnant women)",
+    "bioavailability": "Up to 5x higher than ferrous sulfate",
+    "stability": "Highly stable, does not oxidize readily under normal conditions",
+    "compatibility": "Compatible with vitamins, minerals, and other supplement ingredients without interaction",
+    "advantages": "No metallic taste, no teeth staining, minimal gastric upset, can be taken on empty stomach or with food"
+  },
+  "images": [
+    "ferrochel-powder.jpg",
+    "traacs-certification.png",
+    "chelation-diagram.png",
+    "clinical-research-summary.pdf"
+  ],
+  "manufacturing_process": "Proprietary chelation process combining ferrous iron with glycine amino acids under precisely controlled conditions to form a stable organic complex with molecular weight < 800 Daltons. The process maintains neutral charge to prevent interference with absorption.",
+  "quality_control": "Each batch verified through spectroscopic analysis, molecular weight determination, chelation verification, elemental iron assay by atomic absorption spectroscopy, heavy metals analysis by ICP-MS, and comprehensive microbiological testing.",
+  "sustainability": "Manufactured in ISO 14001 certified facility with environmental management systems. Raw materials sourced responsibly with focus on sustainable sourcing practices."
+}

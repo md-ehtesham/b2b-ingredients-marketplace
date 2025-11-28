@@ -1,0 +1,107 @@
+{
+  "id": "omega-3-fish-oil",
+  "name": "Omega-3 Fish Oil Concentrate 50% EPA/DHA",
+  "brand": null,
+  "type": "Marine Oil",
+  "categories": ["Omega-3", "Fish Oil", "Cardiovascular Health", "Brain Health"],
+  "description": {
+    "short": "Premium molecularly distilled fish oil concentrate with 50% total omega-3 fatty acids (EPA+DHA), IFOS 5-star certified for purity and potency.",
+    "full": "Omega-3 Fish Oil Concentrate is a pharmaceutical-grade marine oil derived from wild-caught, sustainable fish sources including anchovies, sardines, and mackerel. Through advanced molecular distillation and concentration processes, this premium oil achieves 50% total omega-3 content with an optimized EPA and DHA ratio. EPA (eicosapentaenoic acid) and DHA (docosahexaenoic acid) are essential fatty acids critical for cardiovascular health, brain function, joint mobility, and inflammatory response modulation. The molecular distillation process removes environmental contaminants including heavy metals, PCBs, and dioxins to levels far below international limits. IFOS (International Fish Oil Standards) 5-star certification confirms exceptional purity, potency, and freshness with minimal oxidation. The oil is stabilized with mixed tocopherols (vitamin E) to prevent rancidity and maintain freshness throughout shelf life. Ideal for softgel capsules, liquid supplements, and functional food applications."
+  },
+  "specifications": {
+    "purity": "50% total omega-3 fatty acids (EPA+DHA)",
+    "form": "Clear golden oil",
+    "color": "Light yellow to amber",
+    "epa_content": "30% EPA minimum",
+    "dha_content": "20% DHA minimum",
+    "oxidation": {
+      "peroxide_value": "< 5 meq/kg",
+      "anisidine_value": "< 20",
+      "totox": "< 26"
+    },
+    "heavy_metals": {
+      "lead": "< 0.1 ppm",
+      "arsenic": "< 0.1 ppm",
+      "mercury": "< 0.05 ppm",
+      "cadmium": "< 0.1 ppm"
+    },
+    "pcbs": "< 0.09 ppm (ND)",
+    "dioxins": "< 0.5 pg TEQ/g"
+  },
+  "cas_number": "8016-13-5",
+  "einecs_number": "232-382-7",
+  "botanical_name": null,
+  "grade": ["Pharmaceutical Grade", "Food Grade", "IFOS 5-Star"],
+  "supplier": {
+    "name": "Marine Omega Suppliers",
+    "company": "Premium Fish Oil Manufacturers",
+    "country": "Peru / Norway / Iceland",
+    "manufacturing_location": "GMP-certified facilities",
+    "contact": {
+      "phone": "+47-XXXXXXXX",
+      "email": "sales@omega3oil.com",
+      "website": "https://www.omega3fishoil.com"
+    },
+    "certifications": ["IFOS 5-Star", "GMP", "ISO 9001", "Friend of the Sea", "MSC Certified"]
+  },
+  "certifications": ["IFOS 5-Star", "GMP", "Kosher", "Halal", "Friend of the Sea", "MSC Sustainable", "Non-GMO"],
+  "regulatory_status": {
+    "fda": "GRAS",
+    "efsa": "Approved novel food",
+    "novel_food": "Authorized omega-3 source",
+    "health_claims": "Supports cardiovascular and brain health (EU and US approved)"
+  },
+  "allergen_information": "Contains fish. Free from shellfish, milk, eggs, tree nuts, peanuts, wheat, soybeans, and gluten.",
+  "gmo_status": "Non-GMO",
+  "applications": [
+    "Omega-3 softgel supplements",
+    "Liquid fish oil products",
+    "Cardiovascular health formulations",
+    "Brain and cognitive health supplements",
+    "Prenatal and infant nutrition",
+    "Sports nutrition recovery products",
+    "Functional foods and beverages",
+    "Pet nutrition products"
+  ],
+  "solubility": "Oil-soluble, dispersible in oil-based systems",
+  "storage_conditions": "Store in tightly sealed containers at temperatures below 15°C. Protect from light, heat, and oxygen. Refrigeration recommended. Use nitrogen blanketing for bulk storage.",
+  "shelf_life": "24 months when stored under recommended conditions with antioxidant protection",
+  "packaging_options": [
+    "190 kg steel drums with nitrogen flush",
+    "25 kg cubitainers with nitrogen",
+    "Bulk isotanks for large volumes",
+    "Custom packaging available"
+  ],
+  "commercial_information": {
+    "minimum_order_quantity": "190 kg (1 drum)",
+    "price_range": "$15-25 per kg depending on specifications and volume",
+    "lead_time": "3-4 weeks",
+    "available_regions": ["Global"],
+    "payment_terms": "30% deposit, balance before shipment; LC accepted"
+  },
+  "documents": {
+    "coa": "Certificate of Analysis with fatty acid profile",
+    "sds": "Safety Data Sheet available",
+    "specs": "Detailed product specifications",
+    "certifications": "IFOS report, Kosher, Halal, MSC certificates",
+    "regulatory": "GRAS documentation, heavy metal test reports, PCB/dioxin analysis"
+  },
+  "technical_data": {
+    "recommended_dosage": "1000-3000 mg EPA+DHA per day",
+    "bioavailability": "High bioavailability in triglyceride or ethyl ester form",
+    "stability": "Stable with proper antioxidant protection and storage",
+    "compatibility": "Compatible with softgel and liquid supplement formats"
+  },
+  "images": [
+    "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800",
+    "https://images.unsplash.com/photo-1607634995358-d4c3a7c2ef6a?w=800"
+  ],
+  "manufacturing_process": "Molecularly distilled from sustainably sourced fish, concentrated, and stabilized with natural tocopherols",
+  "quality_control": "IFOS testing for purity, potency, and freshness. GC analysis for fatty acid profile, heavy metals, PCBs, dioxins",
+  "sustainability": {
+    "eco_friendly": true,
+    "carbon_neutral": false,
+    "sustainable_sourcing": true,
+    "msc_certified": true
+  }
+}

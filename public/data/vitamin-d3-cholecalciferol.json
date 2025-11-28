@@ -1,0 +1,106 @@
+{
+  "id": "vitamin-d3-cholecalciferol",
+  "name": "Vitamin D3 (Cholecalciferol) 1000 IU/mg",
+  "brand": null,
+  "type": "Vitamin",
+  "categories": ["Vitamins", "Bone Health", "Immune Support", "Micronutrients"],
+  "description": {
+    "short": "High-potency vitamin D3 (cholecalciferol) powder at 1 million IU per gram, derived from lanolin for superior bioavailability and stability.",
+    "full": "Vitamin D3 (Cholecalciferol) is the bioidentical form of vitamin D naturally produced in human skin upon exposure to sunlight. This premium pharmaceutical-grade ingredient is manufactured through the photochemical conversion of 7-dehydrocholesterol derived from purified lanolin, followed by crystallization and standardization to 1,000,000 IU per gram (1000 IU/mg). Vitamin D3 is essential for calcium homeostasis, bone mineralization, immune system regulation, cardiovascular health, and cellular function throughout the body. Unlike vitamin D2 (ergocalciferol), cholecalciferol is the more bioactive and longer-lasting form, raising serum 25(OH)D levels more effectively. This ingredient meets USP, EP, and JP pharmacopoeial standards with rigorous quality control for potency, purity, and stability. The powder form allows precise dosing flexibility for tablets, capsules, softgels, and fortified foods. Stabilized against oxidation and moisture degradation for extended shelf life."
+  },
+  "specifications": {
+    "purity": "99.0% minimum (HPLC)",
+    "form": "White to off-white crystalline powder",
+    "color": "White to slightly yellow",
+    "potency": "1,000,000 IU/gram (1000 IU/mg)",
+    "moisture": "Maximum 0.5%",
+    "particle_size": "90% through 60 mesh",
+    "heavy_metals": {
+      "lead": "< 1.0 ppm",
+      "arsenic": "< 1.0 ppm",
+      "mercury": "< 0.1 ppm",
+      "cadmium": "< 0.5 ppm"
+    },
+    "microbiological": {
+      "total_plate_count": "< 1,000 CFU/g",
+      "yeast_mold": "< 100 CFU/g",
+      "e_coli": "Negative",
+      "salmonella": "Negative per 25g"
+    }
+  },
+  "cas_number": "67-97-0",
+  "einecs_number": "200-673-2",
+  "botanical_name": null,
+  "grade": ["USP/NF", "EP", "JP", "Pharmaceutical Grade", "Food Grade"],
+  "supplier": {
+    "name": "Vitamin Manufacturers",
+    "company": "Global Vitamin Producers",
+    "country": "China / Switzerland",
+    "manufacturing_location": "GMP pharmaceutical facilities",
+    "contact": {
+      "phone": "+86-21-XXXXXXXX",
+      "email": "sales@vitamind3.com",
+      "website": "https://www.cholecalciferol.com"
+    },
+    "certifications": ["GMP", "ISO 9001", "ISO 22000", "HACCP", "Kosher", "Halal"]
+  },
+  "certifications": ["USP Verified", "Kosher", "Halal", "Non-GMO", "GMP", "HACCP", "ISO 22000"],
+  "regulatory_status": {
+    "fda": "GRAS, approved food additive",
+    "efsa": "Approved nutrient source",
+    "novel_food": "Not applicable",
+    "health_claims": "Supports bone health, immune function, calcium absorption (EU and US approved)"
+  },
+  "allergen_information": "Derived from lanolin (sheep wool). May not be suitable for strict vegetarians. Free from milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, and soybeans.",
+  "gmo_status": "Non-GMO",
+  "applications": [
+    "Multivitamin formulations",
+    "Bone health supplements",
+    "Immune support products",
+    "Prenatal vitamins",
+    "Infant and children's nutrition",
+    "Fortified dairy products",
+    "Functional foods and beverages",
+    "Clinical nutrition products"
+  ],
+  "solubility": "Fat-soluble, insoluble in water, soluble in fats and oils",
+  "storage_conditions": "Store in tightly sealed containers at controlled room temperature (15-25°C). Protect from light, heat, moisture, and oxygen. Use nitrogen blanketing or desiccants.",
+  "shelf_life": "36 months when stored under recommended conditions",
+  "packaging_options": [
+    "1 kg aluminum foil bags with nitrogen flush",
+    "5 kg fiber drums with PE liner",
+    "25 kg fiber drums with PE liner",
+    "Custom packaging available"
+  ],
+  "commercial_information": {
+    "minimum_order_quantity": "1 kg",
+    "price_range": "$180-280 per kg depending on volume and grade",
+    "lead_time": "3-4 weeks",
+    "available_regions": ["Global"],
+    "payment_terms": "Net 30 days for qualified accounts; LC accepted"
+  },
+  "documents": {
+    "coa": "Certificate of Analysis with HPLC potency verification",
+    "sds": "Safety Data Sheet available",
+    "specs": "USP/EP/JP specifications",
+    "certifications": "Kosher, Halal, GMP certificates",
+    "regulatory": "GRAS notification, pharmacopoeial compliance documentation"
+  },
+  "technical_data": {
+    "recommended_dosage": "400-5000 IU per day (10-125 mcg)",
+    "bioavailability": "Superior bioavailability compared to vitamin D2",
+    "stability": "Stable when protected from oxygen, moisture, and light",
+    "compatibility": "Compatible with most supplement and food formulations"
+  },
+  "images": [
+    "https://images.unsplash.com/photo-1550572017-edd951aa8f72?w=800",
+    "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=800"
+  ],
+  "manufacturing_process": "Photochemical conversion of 7-dehydrocholesterol from lanolin, crystallization, standardization",
+  "quality_control": "HPLC potency analysis, microbiological testing, heavy metal screening, identity verification",
+  "sustainability": {
+    "eco_friendly": true,
+    "carbon_neutral": false,
+    "sustainable_sourcing": true
+  }
+}

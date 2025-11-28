@@ -1,0 +1,110 @@
+{
+  "id": "organic-spirulina-powder",
+  "name": "Organic Spirulina Powder",
+  "brand": null,
+  "type": "Organic Superfood",
+  "categories": ["Organic Ingredients", "Superfoods", "Protein Sources", "Nutritional Supplements"],
+  "description": {
+    "short": "Premium certified organic spirulina powder from Arthrospira platensis, offering 60-65% complete protein with essential amino acids, vitamins, and minerals.",
+    "full": "Organic Spirulina is a nutrient-dense blue-green algae (cyanobacteria) cultivated in controlled freshwater environments and harvested at peak nutritional potency. This superfood contains an exceptional protein profile (60-65% by weight) including all essential amino acids, making it one of nature's most complete plant-based protein sources. Rich in phycocyanin, chlorophyll, beta-carotene, iron, B-vitamins (especially B12), and gamma-linolenic acid (GLA), spirulina supports immune function, energy production, antioxidant protection, and overall wellness. Certified organic by both USDA and EU standards, this spirulina is cultivated without pesticides, herbicides, or GMOs in pristine alkaline water ponds. The gentle spray-drying process preserves heat-sensitive nutrients while ensuring microbiological safety. Spirulina's intense blue-green color comes from phycocyanin, a powerful antioxidant with anti-inflammatory properties. Ideal for functional foods, dietary supplements, smoothies, energy bars, and natural food coloring applications."
+  },
+  "specifications": {
+    "purity": "100% pure Arthrospira platensis",
+    "form": "Fine powder",
+    "color": "Dark green to blue-green",
+    "particle_size": "80-100 mesh",
+    "moisture": "Maximum 8.0%",
+    "protein_content": "60-65% (dry basis)",
+    "phycocyanin": "Minimum 15%",
+    "chlorophyll": "0.8-1.2%",
+    "heavy_metals": {
+      "lead": "< 0.5 ppm",
+      "arsenic": "< 0.5 ppm",
+      "mercury": "< 0.1 ppm",
+      "cadmium": "< 0.3 ppm"
+    },
+    "microbiological": {
+      "total_plate_count": "< 10,000 CFU/g",
+      "yeast_mold": "< 100 CFU/g",
+      "e_coli": "< 10 CFU/g",
+      "salmonella": "Negative per 25g",
+      "s_aureus": "Negative per 10g"
+    }
+  },
+  "cas_number": null,
+  "einecs_number": null,
+  "botanical_name": "Arthrospira platensis",
+  "grade": ["Organic Food Grade", "Dietary Supplement Grade"],
+  "supplier": {
+    "name": "Organic Algae Suppliers",
+    "company": "Various certified organic producers",
+    "country": "China / India / USA",
+    "manufacturing_location": "Organic cultivation facilities worldwide",
+    "contact": {
+      "phone": "+1-800-SPIRULINA",
+      "email": "info@organicspirulina.com",
+      "website": "https://www.organicspirulina.com"
+    },
+    "certifications": ["USDA Organic", "EU Organic", "ISO 22000", "GMP", "Kosher", "Halal"]
+  },
+  "certifications": ["USDA Organic", "EU Organic Certified", "Kosher", "Halal", "Non-GMO Project Verified", "Vegan", "Gluten-Free"],
+  "regulatory_status": {
+    "fda": "GRAS (self-affirmed)",
+    "efsa": "Approved novel food",
+    "novel_food": "Authorized under Regulation (EU) 2015/2283",
+    "health_claims": "High protein content, source of iron and B vitamins"
+  },
+  "allergen_information": "May contain traces of fish and shellfish due to cultivation in aquatic environments. Free from gluten, dairy, soy, and tree nuts.",
+  "gmo_status": "Non-GMO Project Verified",
+  "applications": [
+    "Dietary supplement tablets and capsules",
+    "Protein powder blends",
+    "Superfood smoothie mixes",
+    "Energy bars and health snacks",
+    "Natural food coloring (blue-green)",
+    "Functional beverages",
+    "Pet nutrition products",
+    "Cosmetic ingredients"
+  ],
+  "solubility": "Dispersible in water",
+  "storage_conditions": "Store in a cool, dry place away from direct sunlight. Temperature: below 25°C. Keep container tightly sealed. Use within 6 months of opening.",
+  "shelf_life": "24 months from manufacture date when stored properly",
+  "packaging_options": [
+    "25 kg fiber drums with PE liner",
+    "20 kg cartons with inner PE bags",
+    "10 kg aluminum foil bags",
+    "1 kg retail pouches available"
+  ],
+  "commercial_information": {
+    "minimum_order_quantity": "100 kg",
+    "price_range": "$18-28 per kg (bulk, depending on certification)",
+    "lead_time": "2-3 weeks",
+    "available_regions": ["North America", "Europe", "Asia", "Global"],
+    "payment_terms": "30% deposit, balance before shipment"
+  },
+  "documents": {
+    "coa": "Certificate of Analysis per batch",
+    "sds": "Safety Data Sheet available",
+    "specs": "Product specifications sheet",
+    "certifications": "USDA Organic, EU Organic, Kosher, Halal certificates",
+    "regulatory": "Novel food authorization, GRAS documentation"
+  },
+  "technical_data": {
+    "recommended_dosage": "1-3 grams per day",
+    "bioavailability": "Highly bioavailable nutrients",
+    "stability": "Stable when protected from light and moisture",
+    "compatibility": "Compatible with most food and supplement applications"
+  },
+  "images": [
+    "https://images.unsplash.com/photo-1628191081125-42c9c1b0f4e2?w=800",
+    "https://images.unsplash.com/photo-1505576399279-565b52d4ac71?w=800"
+  ],
+  "manufacturing_process": "Cultivated in controlled alkaline ponds, harvested, spray-dried at low temperatures to preserve nutrients",
+  "quality_control": "Tested for heavy metals, microbiology, nutritional content, and organic compliance",
+  "sustainability": {
+    "eco_friendly": true,
+    "carbon_neutral": true,
+    "sustainable_sourcing": true,
+    "water_efficient": true
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "id": "carnipure-l-carnitine",
+  "name": "Carnipure L-Carnitine",
+  "brand": "Carnipure",
+  "type": "Branded Ingredient",
+  "categories": ["Amino Acids", "Sports Nutrition", "Weight Management", "Energy Support"],
+  "description": {
+    "short": "Premium pharmaceutical-grade L-Carnitine manufactured by Lonza, the world's leading producer of high-quality carnitine ingredients.",
+    "full": "Carnipure is Lonza's branded line of pharmaceutical-grade L-Carnitine products, manufactured in Switzerland using proprietary biosynthesis technology. As the global leader in carnitine production, Lonza ensures exceptional purity (>99%), consistency, and quality through rigorous manufacturing standards and comprehensive quality control. L-Carnitine plays a crucial role in energy metabolism by facilitating the transport of long-chain fatty acids into mitochondria for beta-oxidation, supporting fat metabolism, energy production, and exercise performance. Carnipure is available in multiple forms including L-Carnitine Tartrate, Acetyl-L-Carnitine, and L-Carnitine L-Tartrate, each optimized for specific applications. The product line is extensively researched with over 200 clinical studies demonstrating benefits for athletic performance, weight management, cognitive function, and cardiovascular health. Carnipure is certified vegan, kosher, halal, and non-GMO, meeting the highest international quality standards including USP, EP, and JP monographs."
+  },
+  "specifications": {
+    "purity": "99.0% minimum (anhydrous basis)",
+    "form": "White to off-white crystalline powder",
+    "color": "White to slightly off-white",
+    "particle_size": "90% through 40 mesh",
+    "moisture": "Maximum 2.0%",
+    "ph_value": "5.5-9.5 (5% aqueous solution)",
+    "specific_rotation": "-29.0° to -32.0°",
+    "heavy_metals": {
+      "lead": "< 1.0 ppm",
+      "arsenic": "< 1.0 ppm",
+      "mercury": "< 0.1 ppm",
+      "cadmium": "< 0.5 ppm"
+    },
+    "microbiological": {
+      "total_plate_count": "< 1,000 CFU/g",
+      "yeast_mold": "< 100 CFU/g",
+      "e_coli": "Negative",
+      "salmonella": "Negative per 25g",
+      "s_aureus": "Negative per 10g"
+    }
+  },
+  "cas_number": "541-15-1",
+  "einecs_number": "208-768-0",
+  "botanical_name": null,
+  "grade": ["Pharmaceutical Grade", "USP/NF", "EP", "JP", "Food Grade"],
+  "supplier": {
+    "name": "Lonza Consumer Health & Nutrition",
+    "company": "Lonza Group Ltd",
+    "country": "Switzerland",
+    "manufacturing_location": "Visp, Switzerland",
+    "contact": {
+      "phone": "+41 27 948 77 77",
+      "email": "carnipure@lonza.com",
+      "website": "https://www.lonza.com/carnipure"
+    },
+    "certifications": ["ISO 9001", "ISO 14001", "GMP", "FSSC 22000", "Halal", "Kosher", "Informed Sport"]
+  },
+  "certifications": ["USP Verified", "Kosher", "Halal", "Vegan", "Non-GMO", "GMP", "Informed Sport", "FSSC 22000"],
+  "regulatory_status": {
+    "fda": "GRAS",
+    "efsa": "Approved as food supplement",
+    "novel_food": "Not applicable",
+    "health_claims": "Supports fat metabolism and energy production (US and EU approved structure-function claims)"
+  },
+  "allergen_information": "Free from all major allergens. Does not contain milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, soybeans, or gluten.",
+  "gmo_status": "Non-GMO",
+  "applications": [
+    "Sports nutrition and performance supplements",
+    "Weight management formulations",
+    "Energy and endurance products",
+    "Cognitive health supplements",
+    "Cardiovascular support products",
+    "Anti-aging formulations",
+    "Medical nutrition products",
+    "Functional foods and beverages"
+  ],
+  "solubility": "Freely soluble in water, slightly soluble in alcohol",
+  "storage_conditions": "Store in tightly closed containers in a cool, dry place. Protect from light and moisture. Temperature: 15-25°C.",
+  "shelf_life": "60 months when stored under recommended conditions in original unopened packaging",
+  "packaging_options": [
+    "25 kg fiber drums",
+    "20 kg cartons with PE liner",
+    "Custom packaging available"
+  ],
+  "commercial_information": {
+    "minimum_order_quantity": "100 kg",
+    "price_range": "Contact for quote",
+    "lead_time": "3-4 weeks",
+    "available_regions": ["Global"],
+    "payment_terms": "Net 30-60 days for qualified accounts"
+  },
+  "documents": {
+    "coa": "Certificate of Analysis provided per batch",
+    "sds": "Safety Data Sheet available",
+    "specs": "Product specifications available",
+    "certifications": "USP, Kosher, Halal, Informed Sport certificates",
+    "regulatory": "GRAS documentation, regulatory support files"
+  },
+  "technical_data": {
+    "recommended_dosage": "500-2000 mg per day",
+    "bioavailability": "High oral bioavailability",
+    "stability": "Stable under normal conditions",
+    "compatibility": "Compatible with most supplement formulations"
+  },
+  "images": [
+    "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=800",
+    "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800"
+  ],
+  "manufacturing_process": "Biosynthesis fermentation process using proprietary Lonza technology",
+  "quality_control": "Every batch tested for purity, heavy metals, microbiological contamination, and identity",
+  "sustainability": {
+    "eco_friendly": true,
+    "carbon_neutral": false,
+    "sustainable_sourcing": true
+  }
+}

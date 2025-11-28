@@ -1,0 +1,126 @@
+{
+  "id": "bromelain-enzyme-pineapple",
+  "name": "Bromelain Enzyme (Pineapple Protease)",
+  "brand": "Catalex Bio / Multiple Suppliers",
+  "type": "Standardized Botanical Extract",
+  "categories": ["Enzymes", "Digestive Supplements", "Proteolytic Enzymes", "Sports Nutrition", "Wellness Supplements"],
+  "description": {
+    "short": "Premium bromelain enzyme derived from pineapple stems, a powerful proteolytic enzyme that supports protein digestion, muscle recovery, and inflammation management for dietary supplement and functional food applications.",
+    "full": "Bromelain is a group of proteolytic enzymes naturally found in the stem and fruit of the pineapple plant (Ananas comosus), representing one of the most studied plant-derived enzymes in modern nutrition. This powerful enzyme complex breaks down proteins into amino acids and smaller peptides, facilitating efficient protein digestion and absorption. Bromelain has gained significant popularity in sports nutrition, digestive health formulations, and anti-inflammatory supplements due to its well-documented biological activities. The enzyme is extracted from fresh pineapple stems through proprietary isolation and standardization processes, resulting in highly potent powdered concentrations suitable for dietary supplements, functional foods, and beverages. Bromelain demonstrates remarkable thermolability but maintains good stability when properly processed and stored, with activity expressed in gelatin digestion units (GDU) or milk clotting units (MCU). Common industrial specifications include 2,000-2,400 GDU per gram, with one GDU defined as the amount of enzyme that digests one milligram of gelatin in twenty minutes at optimal temperature and pH conditions. Beyond digestive support, bromelain has shown promising research applications in muscle recovery post-exercise, joint health, immune function modulation, and systemic inflammation management. The enzyme is recognized as GRAS (Generally Recognized as Safe) by the FDA and approved by EFSA for food and nutraceutical applications, with manufacturing requiring GMP-certified facilities. Modern bromelain supplements are typically standardized to ensure consistent potency and bioactivity across batches, making them reliable ingredients for formulators seeking natural, plant-based digestive enzyme solutions. Its multi-functional benefits, strong safety profile, and extensive scientific literature make bromelain a cornerstone ingredient in premium digestive enzyme formulations worldwide."
+  },
+  "specifications": {
+    "purity": "≥ 90% protein content",
+    "form": "Fine powder",
+    "color": "Light tan to light brown",
+    "particle_size": "80-200 mesh (NLT 90% through 40 mesh)",
+    "moisture": "≤ 7.0% (Loss on Drying)",
+    "ph_value": "4.5-7.0 (1% solution)",
+    "activity": "2,000-2,400 GDU/g (Gelatin Digestion Units) or 3,000-3,600 MCU/g (Milk Clotting Units)",
+    "heavy_metals": {
+      "lead": "≤ 2 ppm",
+      "arsenic": "≤ 1 ppm",
+      "mercury": "≤ 0.1 ppm",
+      "cadmium": "≤ 1 ppm"
+    },
+    "microbiological": {
+      "total_plate_count": "≤ 10,000 CFU/g",
+      "yeast_mold": "≤ 500 CFU/g",
+      "e_coli": "Absent in 10g",
+      "salmonella": "Absent in 25g",
+      "staphylococcus_aureus": "Absent in 10g"
+    }
+  },
+  "cas_number": "37259-61-9",
+  "einecs_number": "253-292-6",
+  "botanical_name": "Ananas comosus",
+  "grade": ["Food Grade", "Dietary Supplement Grade", "Pharmaceutical Grade"],
+  "supplier": {
+    "name": "Catalex Bio / Multiple B2B Suppliers",
+    "company": "Various enzyme manufacturers and distributors",
+    "country": "United States, Costa Rica, India",
+    "manufacturing_location": "Costa Rica (primary source), India, United States",
+    "contact": {
+      "phone": "Contact supplier directly",
+      "email": "Contact for quotation",
+      "website": "https://catalexbio.com"
+    },
+    "certifications": ["ISO 9001", "GMP", "FSSC 22000", "Kosher", "Halal"]
+  },
+  "certifications": ["FDA GRAS", "EFSA Approved", "GMP Certified", "Kosher", "Halal", "Non-GMO", "Vegan"],
+  "regulatory_status": {
+    "fda": "GRAS (Generally Recognized as Safe) for food use",
+    "efsa": "Approved as food ingredient",
+    "novel_food": "Not applicable - traditional use",
+    "health_claims": "Supports protein digestion, may support muscle recovery and joint health"
+  },
+  "allergen_information": "Contains pineapple. May contain traces of other fruits. Free from major allergens (milk, eggs, fish, shellfish, tree nuts, peanuts, wheat, soy). Not suitable for individuals with pineapple allergy or latex cross-reactivity.",
+  "gmo_status": "Non-GMO (plant-derived enzyme)",
+  "applications": [
+    "Digestive enzyme supplements and blends",
+    "Sports nutrition and muscle recovery products",
+    "Joint health and mobility supplements",
+    "Anti-inflammatory formulations",
+    "Protein digestion support supplements",
+    "Functional beverages and smoothies",
+    "Post-workout recovery products",
+    "Multi-enzyme digestive formulas",
+    "Natural food processing applications",
+    "Cosmetic and skincare products"
+  ],
+  "solubility": "Dispersible in aqueous solutions; activity dependent on pH and temperature",
+  "storage_conditions": "Store in a cool, dry place below 25°C. Keep container tightly sealed. Protect from moisture, heat, and direct sunlight. Ensure low humidity storage (relative humidity < 60%).",
+  "shelf_life": "24-36 months from date of manufacture when stored under recommended conditions",
+  "packaging_options": [
+    "25 kg fiber drums with PE liner",
+    "10 kg aluminum bags",
+    "5 kg cartons with PE bags",
+    "1 kg aluminum pouches",
+    "Custom packaging available upon request"
+  ],
+  "commercial_information": {
+    "minimum_order_quantity": "25 kg",
+    "price_range": "$80-200 per kg USD (varies by supplier and purity grade)",
+    "lead_time": "2-4 weeks",
+    "available_regions": ["North America", "Europe", "Asia", "Global"],
+    "payment_terms": "T/T, L/C, Net 30-60 days for qualified buyers"
+  },
+  "documents": {
+    "coa": "Certificate of Analysis with enzyme activity verification (GDU/MCU assay)",
+    "sds": "Safety Data Sheet (MSDS)",
+    "specs": "Complete product specification sheet with enzyme activity details",
+    "certifications": "FDA GRAS, ISO 9001, GMP, Kosher, Halal certificates",
+    "regulatory": "GRAS documentation, regulatory support files",
+    "analytical": "Heavy metals, microbiology, enzyme activity test reports"
+  },
+  "technical_data": {
+    "recommended_dosage": "500-3,000 mg per day (typically 1,700-2,400 mg per serving)",
+    "bioavailability": "Optimal absorption in acidic and neutral pH environments; protect from stomach acid with enteric coating for targeted delivery",
+    "stability": "Stable under normal storage; temperature and humidity sensitive; deactivates rapidly above 60°C",
+    "compatibility": "Compatible with other digestive enzymes (papain, lipase, amylase); may interact with certain medications; stable in most supplement matrices"
+  },
+  "images": [
+    "bromelain_powder_light_tan.jpg",
+    "pineapple_plant_stem.jpg",
+    "enzyme_activity_chart.png",
+    "gdu_specification_certificate.pdf",
+    "molecular_structure_bromelain.png"
+  ],
+  "manufacturing_process": "Bromelain is extracted from fresh pineapple stems through enzymatic liberation and liquid-solid extraction using food-grade processing methods. The crude extract undergoes concentration via membrane filtration, followed by precipitation and crystallization stages to achieve standardized potency. Final processing includes drying (freeze-drying or spray-drying at controlled temperatures), micronization to fine powder, and standardization to guaranteed GDU/MCU activity levels.",
+  "quality_control": "Every batch undergoes enzyme activity assay (GDU and MCU units), heavy metals testing (ICP-MS), microbiological analysis (plate count, pathogen screening), moisture determination, particle size analysis, and stability testing. Identity verification through protein electrophoresis.",
+  "sustainability": "Sourced from sustainable pineapple farming operations with waste valorization (stem utilization reduces agricultural waste). Processed in ISO 14001 certified facilities with environmental management systems.",
+  "enzyme_benefits": [
+    "Breaks down protein into digestible amino acids and peptides",
+    "Supports efficient protein digestion and nutrient absorption",
+    "May reduce digestive discomfort and bloating post-meals",
+    "Supports muscle recovery following intense exercise",
+    "May help manage exercise-induced inflammation and soreness",
+    "Supports joint health and mobility through anti-inflammatory properties",
+    "Natural alternative to synthetic digestive aids",
+    "Generally well-tolerated with excellent safety profile"
+  ],
+  "enzyme_units_explanation": {
+    "gdu": "Gelatin Digestion Unit - measures enzyme activity by quantifying gelatin digestion at 37°C, pH 4.5",
+    "mcu": "Milk Clotting Unit - alternative measurement indicating enzyme's ability to coagulate milk protein",
+    "conversion": "Approximately 1 GDU = 1.5 MCU or 2,000 GDU ≈ 3,000 MCU per gram"
+  }
+}

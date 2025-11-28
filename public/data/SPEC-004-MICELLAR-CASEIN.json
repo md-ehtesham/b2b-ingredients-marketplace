@@ -1,0 +1,138 @@
+{
+  "id": "SPEC-004-MCC",
+  "name": "Micellar Casein Protein",
+  "brand": "Premium Micellar Casein",
+  "type": "Specialty Protein",
+  "categories": ["Specialty Proteins", "Dairy Proteins", "Casein Proteins", "Sports Nutrition", "Sustained Release Proteins"],
+  "description": {
+    "short": "Premium micellar casein protein with 80-83% protein content, slow-digesting specialty protein optimized for sustained amino acid delivery, muscle protein synthesis, and nighttime recovery applications.",
+    "full": "Micellar Casein represents the premier slow-digesting specialty protein ingredient derived from milk, constituting approximately 80% of milk's total protein content. This premium ingredient is isolated using innovative microfiltration technology that preserves the natural micellar structure of casein proteins, maintaining the tight quaternary structure that enables its characteristic slow, sustained protein digestion and amino acid release. Unlike fast-digesting whey protein, micellar casein undergoes gradual hydrolyzation in the acidic gastric environment, forming curd-like structures that extend digestion time to 6-8 hours or longer, providing prolonged amino acid availability to muscles and facilitating extended muscle protein synthesis throughout extended periods including overnight recovery. Micellar casein delivers a complete amino acid profile containing all 9 essential amino acids with exceptional levels of branched-chain amino acids (BCAAs) and leucine, which are critical triggers for muscle protein synthesis. The specification includes over 4,500 mg of BCAAs per standard 25-30 gram serving, with leucine comprising approximately 11-12% of the total amino acid profile - a concentration that rivals whey protein for muscle-building efficacy despite the extended absorption timeline. The high proline and glutamic acid content (approximately 20% of total amino acids) contributes to the protein's gel-forming and structural tissue-support properties. Micellar casein features a creamy, rich taste profile with excellent mixing properties, minimal grittiness, and good sensory characteristics that make it suitable for beverages, smoothies, and protein-fortified foods. The ingredient is produced in FDA-registered, GMP-certified facilities using selective precipitation and microfiltration to achieve high purity while maintaining casein protein's native micellar structure. The product undergoes rigorous testing for purity, amino acid profile verification, heavy metals screening, microbiological safety, and lactose content confirmation. Applications include nighttime recovery supplements, sustained-release protein formulations, endurance sports nutrition products, muscle-building supplements designed for extended amino acid delivery, clinical nutrition applications, meal replacement products, and functional food fortification targeting athletes and fitness enthusiasts seeking optimized muscle protein synthesis over extended periods."
+  },
+  "specifications": {
+    "purity": "80-83% protein (on dry basis)",
+    "form": "Fine powder",
+    "color": "Cream to pale white",
+    "particle_size": "95% pass 60 mesh",
+    "moisture": "Maximum 6.0%",
+    "ph_value": "6.0-7.0 (1% solution)",
+    "assay": "Total protein content 80-83% (dry weight)",
+    "lactose_content": "< 1.0%",
+    "fat_content": "< 1.0%",
+    "ash_content": "5.0-7.0%",
+    "bulk_density": "0.5-0.7 g/mL",
+    "heavy_metals": {
+      "lead": "< 2 ppm",
+      "arsenic": "< 1 ppm",
+      "mercury": "< 0.1 ppm",
+      "cadmium": "< 1 ppm"
+    },
+    "microbiological": {
+      "total_plate_count": "< 10,000 CFU/g",
+      "yeast_mold": "< 100 CFU/g",
+      "e_coli": "< 10 CFU/g",
+      "salmonella": "Negative in 25g",
+      "staphylococcus_aureus": "< 100 CFU/g"
+    }
+  },
+  "cas_number": "9005-71-4",
+  "einecs_number": "232-555-1",
+  "botanical_name": null,
+  "grade": ["Food Grade", "Pharmaceutical Grade", "Sports Nutrition Grade", "Dietary Supplement Grade"],
+  "supplier": {
+    "name": "Various Premium Casein Manufacturers",
+    "company": "Glanbia (Kasein), Fonterra, Ingredia, DMV International",
+    "country": "Multiple (USA, Europe, Oceania)",
+    "manufacturing_location": "USA, European Union, New Zealand facilities (facility-dependent)",
+    "contact": {
+      "phone": "Varies by supplier - contact directly",
+      "email": "sales@micellar-casein-supplier.com",
+      "website": "https://www.nutritionalproteins.com"
+    },
+    "certifications": ["FDA Registered", "GMP", "ISO 9001", "ISO 22000", "FSSC 22000", "Kosher", "Halal"]
+  },
+  "certifications": ["Kosher", "Halal", "Non-GMO", "GMP Certified", "FDA GRAS", "USP Verified", "ISO 9001", "ISO 22000", "Gluten-Free"],
+  "regulatory_status": {
+    "fda": "GRAS - FDA approved for food and dietary supplement use",
+    "efsa": "Approved as dairy protein ingredient",
+    "novel_food": "Not applicable - established ingredient with long history of use",
+    "health_claims": "Supports muscle growth and maintenance, supports protein intake for muscle building, aids recovery"
+  },
+  "allergen_information": "Contains milk-derived protein. Contains dairy. Low lactose but may not be suitable for severe lactose intolerance. Free from soy, gluten, fish, shellfish, tree nuts, and peanuts. Produced in facilities that may handle other allergens.",
+  "gmo_status": "Non-GMO",
+  "applications": [
+    "Nighttime recovery protein supplements",
+    "Slow-digesting meal replacement products",
+    "Sustained-release muscle-building formulations",
+    "Endurance sports nutrition products",
+    "Extended amino acid delivery supplements",
+    "Protein-enriched functional beverages",
+    "Clinically-designed muscle-support products",
+    "Overnight recovery nutrition",
+    "Anti-catabolic nutrition supplements",
+    "Medical and clinical nutrition applications",
+    "Strength training and bodybuilding supplements",
+    "Functional food fortification (yogurt, milk products)"
+  ],
+  "solubility": "Good solubility in cold and warm water, creates smooth suspension without grittiness, good mixing characteristics, can form desirable creamy mouthfeel in beverages",
+  "storage_conditions": "Store in a cool, dry place below 25°C. Keep container tightly sealed. Protect from moisture and humidity. Avoid exposure to strong odors.",
+  "shelf_life": "24-36 months from date of manufacture when stored in sealed original packaging under recommended storage conditions",
+  "packaging_options": [
+    "25 kg fiber drums with PE liner",
+    "20 kg cartons with PE inner bags",
+    "10 kg bags",
+    "5 kg bags",
+    "2.27 kg (5 lb) retail pouches",
+    "Custom packaging available"
+  ],
+  "commercial_information": {
+    "minimum_order_quantity": "100 kg",
+    "price_range": "Contact for quotation (premium pricing)",
+    "lead_time": "2-4 weeks for standard orders",
+    "available_regions": ["North America", "Europe", "Asia Pacific", "Global"],
+    "payment_terms": "Net 30-60 days for approved accounts"
+  },
+  "documents": {
+    "coa": "Certificate of Analysis per batch with amino acid profile",
+    "sds": "Safety Data Sheet (MSDS) available",
+    "specs": "Product specification sheet and technical data",
+    "certifications": "GMP, ISO, Kosher, Halal certificates",
+    "regulatory": "FDA GRAS documentation, regulatory dossier",
+    "clinical_studies": "Published research on slow-digestion profile available"
+  },
+  "technical_data": {
+    "recommended_dosage": "20-40 grams per serving (typically 25-30g per serving)",
+    "bioavailability": "Slow-digesting - 6-8+ hour digestion and amino acid release profile",
+    "stability": "Stable under recommended storage; hygroscopic - protect from moisture",
+    "compatibility": "Compatible with vitamins, minerals, and carbohydrates in supplement and food formulations"
+  },
+  "images": [
+    "micellar_casein_powder.jpg",
+    "amino_acid_profile_chart.png",
+    "digestion_kinetics_diagram.jpg",
+    "gmp_certification.pdf"
+  ],
+  "manufacturing_process": "Milk is processed to remove whey proteins, fat, and other components while preserving the native micellar structure of casein. Microfiltration technology selectively separates casein micelles from other milk proteins. The concentrated casein is then spray-dried at optimized temperatures to maintain micellar structure, followed by milling to achieve consistent fine powder.",
+  "quality_control": "Each batch tested for protein content and amino acid profile (HPLC), heavy metals analysis (ICP-MS), microbiological testing (plate count, pathogens), moisture, ash content, lactose content confirmation, and shelf-life stability verification.",
+  "sustainability": "Sourced from dairy suppliers with sustainable farming practices. Facilities operate under ISO 14001 environmental management with waste reduction programs.",
+  "amino_acid_profile": {
+    "leucine": "9.5-11.0%",
+    "isoleucine": "5.0-5.5%",
+    "valine": "6.0-6.5%",
+    "methionine": "2.5-3.0%",
+    "phenylalanine": "4.5-5.0%",
+    "threonine": "4.0-4.5%",
+    "tryptophan": "1.2-1.5%",
+    "lysine": "7.5-8.0%",
+    "histidine": "2.5-3.0%",
+    "glutamic_acid": "20.0-21.0%",
+    "proline": "10.0-11.0%",
+    "alanine": "2.5-3.0%"
+  },
+  "bcaa_content": "> 4,500 mg per 25g serving (leucine + isoleucine + valine)",
+  "digestion_characteristics": {
+    "gastric_phase": "Forms protective curd in stomach",
+    "intestinal_absorption": "Gradual release over 6-8+ hours",
+    "amino_acid_peak": "Extended delivery over prolonged period",
+    "mucle_protein_synthesis_window": "Extended stimulation vs. rapid whey protein peak"
+  }
+}
